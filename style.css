@@ -578,3 +578,8 @@ button.chart__zoom{font-family:inherit;cursor:pointer;min-height:40px}
 .modal img{display:block;width:100%;height:auto}
 .modal--chart img{max-height:calc(92vh - 70px);object-fit:contain}
 @media(max-width:760px){.modal img{width:900px;max-width:none;max-height:none}}
+
+/* 13. CARDS DE FUNDOS: ADMINISTRADOR E BENCHMARK ------------------------ */
+.card--fund .stats { margin-top: 0; }
+.fund-info { display: flex; flex-direction: column; gap: 10px; margin: 0; padding-top: 14px; border-top: 1px solid var(--linha); }
+.fund-info .stat__value { font-weight: 500; line-height: 1.45; overflow-wrap: anywhere; }

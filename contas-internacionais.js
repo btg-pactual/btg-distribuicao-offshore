@@ -59,118 +59,118 @@ if (tabList) {
 
 const fundGroups = [
   {name:"Renda Fixa - Curta Duração", products:[
-    {name:"PIMCO Low Duration Income", isin:"IE00BDT57T44", ytd:-0.31},
-    {name:"Lord Abbett Short Duration Income", isin:"IE00BFNWXY26", ytd:0.24},
-    {name:"Muzinich Enhanced Yield Short-Term", isin:"IE00BF2T2K37", ytd:0.52}
+    {name:"PIMCO Low Duration Income", isin:"IE00BDT57T44", ytd:1.25, minimum:"USD 500,00", redemption:"D+3", administrator:"PIMCO GLOBAL ADVISORS (EUROPE) LTD (IE)", benchmark:"Bloomberg U.S. Aggregate 1-3 Years Index (CHF Hedged)"},
+    {name:"Lord Abbett Short Duration Income", isin:"IE00BFNWXY26", ytd:1.77, minimum:"USD 500,00", redemption:"D+3", administrator:"LORD ABBETT (IRELAND) LTD (IE)", benchmark:"ICE BofA 1-3 Year U.S. Corporate Index AUD"},
+    {name:"Muzinich Enhanced Yield Short-Term", isin:"IE00BF2T2K37", ytd:1.28, minimum:"USD 500,00", redemption:"D+3", administrator:"MUZINICH & CO LTD (IE)", benchmark:"BofA Merrill Lynch German Federal Govt (1-3 Yr) Index (G1D0)"}
   ]},
   {name:"Renda Fixa - Curta Duração Ligada à Inflação", products:[
-    {name:"AXA Global Inflation Short Duration", isin:"LU1353950568", ytd:0.68}
+    {name:"AXA Global Inflation Short Duration", isin:"LU1353950568", ytd:1.39, minimum:"USD 750,00", redemption:"D+3", administrator:"BNP PARIBAS ASSET MANAGEMENT EUROPE (LU)", benchmark:"100% Bloomberg World Govt Inflation-Linked 1-5 Yrs Hedged EUR"}
   ]},
   {name:"Renda Fixa - Flexível", products:[
-    {name:"PIMCO Income", isin:"IE00B7KFL990", ytd:-3.48},
-    {name:"BTG Pactual Global Fixed Income", isin:"LU2842190071", ytd:-2.84},
-    {name:"Morgan Stanley Global Fixed Income Opportunities", isin:"LU0694238766", ytd:-0.99}
+    {name:"PIMCO Income", isin:"IE00B7KFL990", ytd:-1.13, minimum:"USD 10,00", redemption:"D+3", administrator:"PIMCO GLOBAL ADVISORS (EUROPE) LTD (IE)", benchmark:"Bloomberg U.S. Aggregate (AUD Hedged) Index"},
+    {name:"BTG Pactual Global Fixed Income", isin:"LU2842190071", ytd:-1.13, minimum:"USD 500,00", redemption:"D+6", administrator:"BTG PACTUAL EUROPE AM S.A. (LU)", benchmark:"Não informado"},
+    {name:"Morgan Stanley Global Fixed Income Opportunities", isin:"LU0694238766", ytd:0.94, minimum:"USD 500,00", redemption:"D+3", administrator:"MORGAN STANLEY IM LTD (LU)", benchmark:"Não informado"}
   ]},
   {name:"Money Market", products:[
-    {name:'INVESCO US DOLLAR LIQUIDITY PORTFOLIO "RES" (USD) ACC', isin:"IE00BLDGKV28", ytd:2.44, minimum:"USD 1.000,00", redemption:"D+1"},
-    {name:"FT Western Asset US Government Liquidity", isin:"IE00B19Z6R17", ytd:2.31, minimum:"USD 100,00", redemption:"D+1"}
+    {name:'INVESCO US DOLLAR LIQUIDITY PORTFOLIO "RES" (USD) ACC', isin:"IE00BLDGKV28", ytd:3.35, minimum:"USD 1.000,00", redemption:"D+0", administrator:"INVESCO GLOBAL AM LTD (IE)", benchmark:"Não informado"},
+    {name:"FT Western Asset US Government Liquidity", isin:"IE00B19Z6R17", ytd:3.18, minimum:"USD 100,00", redemption:"D+1", administrator:"FRANKLIN TEMPLETON IM LTD (IE)", benchmark:"Citigroup 1 Month U.S. Treasury Bill Index"}
   ]},
   {name:"Crédito Global (posição existente)", products:[
-    {name:"BTG Pactual Sicav Global Credit Fund", isin:"LU3435271443", minimum:"USD 1.000,00", redemption:"D+2/D+6", yield:"7.44% a.a."}
+    {name:"BTG Pactual Sicav Global Credit Fund", isin:"LU3435271443", minimum:"USD 1.000,00", redemption:"D+2/D+6", yield:"7.44% a.a.", administrator:"Não informado", benchmark:"Não informado"}
   ]},
   {name:"Renda Fixa - Agregado Global", products:[
-    {name:"PIMCO Total Return Bond", isin:"IE00B11XZ988", ytd:-3.95}
+    {name:"PIMCO Total Return Bond", isin:"IE00B11XZ988", ytd:-1.31, minimum:"USD 500,00", redemption:"D+3", administrator:"PIMCO GLOBAL ADVISORS (EUROPE) LTD (IE)", benchmark:"Bloomberg U.S. Aggregate Index"}
   ]},
   {name:"Renda Fixa - Grau de Investimento", products:[
-    {name:"JPM Global Corporate Bond", isin:"LU0408846375", ytd:-2.86},
-    {name:"Goldman Sachs - US Credit", isin:"LU0546920561", ytd:-4.40},
-    {name:"MAN GLG Global Inverstment Grade Opportunities", isin:"IE000GDY7UP9", ytd:-0.39}
+    {name:"JPM Global Corporate Bond", isin:"LU0408846375", ytd:-0.97, minimum:"USD 1.000,00", redemption:"D+3", administrator:"JP MORGAN AM (EUROPE) (LU)", benchmark:"Bloomberg Global Aggregate Corporate Index (Total Return Gross) Hedged to USD"},
+    {name:"Goldman Sachs - US Credit", isin:"LU0546920561", ytd:-2.28, minimum:"USD 500,00", redemption:"D+3", administrator:"GOLDMAN SACHS ASSET MANAGEMENT B.V (LU)", benchmark:"Bloomberg US Aggregate Corporate"},
+    {name:"MAN GLG Global Inverstment Grade Opportunities", isin:"IE000GDY7UP9", ytd:1.16, minimum:"USD 500,00", redemption:"D+3", administrator:"MAN AM (IE)", benchmark:"ICE BofA Global Large Cap Corporate Index"}
   ]},
   {name:"Renda Fixa - High Yield", products:[
-    {name:"AXA US Short Duration High Yield", isin:"LU0292585030", ytd:-0.18},
-    {name:"Nomura US High Yield", isin:"IE00B3RW7J78", ytd:-0.38},
-    {name:"Blackrock Global High Yield Bond", isin:"LU0171284937", ytd:0.06},
-    {name:"Robeco High Yield", isin:"LU0594695099", ytd:0.23},
-    {name:"Oaktree Global Credit Fund R USD Acc", isin:"LU1617686933", ytd:0.53},
-    {name:"Nordea 1 - European High Yield Bond", isin:"LU0637316331", ytd:1.02}
+    {name:"AXA US Short Duration High Yield", isin:"LU0292585030", ytd:2.21, minimum:"USD 750,00", redemption:"D+3", administrator:"BNP PARIBAS ASSET MANAGEMENT EUROPE (LU)", benchmark:"Não informado"},
+    {name:"Nomura US High Yield", isin:"IE00B3RW7J78", ytd:-0.45, minimum:"USD 500,00", redemption:"D+3", administrator:"NOMURA AM (IE)", benchmark:"ICE BofA US High Yield Constrained Index"},
+    {name:"Blackrock Global High Yield Bond", isin:"LU0171284937", ytd:0.3, minimum:"USD 1.000,00", redemption:"D+3", administrator:"BLACKROCK LUX (LU)", benchmark:"ICE BofAML Global High Yield Constrained USD Hedged Index"},
+    {name:"Robeco High Yield", isin:"LU0594695099", ytd:1.37, minimum:"USD 750,00", redemption:"D+3", administrator:"ROBECO INST AM (LU)", benchmark:"Bloomberg US Corporate High Yield + Pan Euro HY ex Financials 2.5% Issuer Cap (hedged into SGD)"},
+    {name:"Oaktree Global Credit Fund R USD Acc", isin:"LU1617686933", ytd:1.38, minimum:"USD 750,00", redemption:"D+8", administrator:"OAKTREE CAPITAL MGMT (LU)", benchmark:"S&P UBS Western European Leveraged Loan Index"},
+    {name:"Nordea 1 - European High Yield Bond", isin:"LU0637316331", ytd:1.42, minimum:"USD 750,00", redemption:"D+3", administrator:"NORDEA INV FUNDS (LU)", benchmark:"ICE BofAML European Currency High Yield Constrained Index - Total Return 100% Hedged to EUR"}
   ]},
   {name:"Renda Fixa - Mercados Emergentes", products:[
-    {name:"Goldman Sachs EM Corporate Bond", isin:"LU0622305505", ytd:-0.11},
-    {name:"Loomis Sayles S/T EM Markets Bond", isin:"LU0980585243", ytd:-0.03},
-    {name:"BTG SICAV Latin American Corporate Debt", isin:"LU0866202517", ytd:0.96},
-    {name:"Neuberger Berman Emerging Markets Debt HC", isin:"IE00B986J944", ytd:-0.79}
+    {name:"Goldman Sachs EM Corporate Bond", isin:"LU0622305505", ytd:0.23, minimum:"USD 500,00", redemption:"D+3", administrator:"GOLDMAN SACHS AM (LU)", benchmark:"J.P. Morgan Corporate Emerging Markets Bond IndexBroad Diversified (Total Return Gross)"},
+    {name:"Loomis Sayles S/T EM Markets Bond", isin:"LU0980585243", ytd:0.39, minimum:"USD 1.000,00", redemption:"D+3", administrator:"NATIXIS IM INTERNATIONAL (LU)", benchmark:"Não informado"},
+    {name:"BTG SICAV Latin American Corporate Debt", isin:"LU0866202517", ytd:1, minimum:"USD 500,00", redemption:"D+3", administrator:"BTG PACTUAL EUROPE AM S.A. (LU)", benchmark:"JP Morgan Cembi Broad Latam 10-40"},
+    {name:"Neuberger Berman Emerging Markets Debt HC", isin:"IE00B986J944", ytd:-0.43, minimum:"USD 500,00", redemption:"D+3", administrator:"NEUBERGER BERMAN EUROPE LTD (IE)", benchmark:"J.P. Morgan Screened Tilted & Reweighted CEMBI Global Diversified Index"}
   ]},
   {name:"Renda Fixa - Retorno Absoluto", products:[
-    {name:"Jupiter Strategic Absolute Return", isin:"IE000FBV19S5", ytd:2.00},
-    {name:"DNCA Invest Alpha Bonds", isin:"LU1860994273", ytd:2.08}
+    {name:"Jupiter Strategic Absolute Return", isin:"IE000FBV19S5", ytd:1.8, minimum:"USD 500,00", redemption:"D+3", administrator:"JUPITER AM (EUROPE) LT (IE)", benchmark:"Singapore Overnight Rate Average"},
+    {name:"DNCA Invest Alpha Bonds", isin:"LU1860994273", ytd:3.62, minimum:"USD 1.000,00", redemption:"D+2", administrator:"Não informado", benchmark:"Não informado"}
   ]},
   {name:"Ações - Global", products:[
-    {name:"BTG Pactual Sicav Global Equities", isin:"LU3060589838", ytd:9.72, minimum:"USD 1.000,00", redemption:"D+2/D+6"},
-    {name:"Jupiter Merian World Equity", isin:"IE0005263466", ytd:12.42},
-    {name:"Wellington Global Quality Growth", isin:"LU1084869962", ytd:6.76},
-    {name:"WCM Select Global Growth Equity", isin:"LU2169560799", ytd:8.38},
-    {name:"JPM Global Select Equity", isin:"LU0070217475", ytd:5.76}
+    {name:"BTG Pactual Sicav Global Equities", isin:"LU3060589838", ytd:9.72, minimum:"USD 1.000,00", redemption:"D+2/D+6", administrator:"BTG PACTUAL EUROPE AM S.A. (LU)", benchmark:"Não informado"},
+    {name:"Jupiter Merian World Equity", isin:"IE0005263466", ytd:8.06, minimum:"USD 500,00", redemption:"D+3", administrator:"JUPITER AM (EUROPE) LT (IE)", benchmark:"MSCI World Index"},
+    {name:"Wellington Global Quality Growth", isin:"LU1084869962", ytd:0.11, minimum:"USD 500,00", redemption:"D+2", administrator:"WELLINGTON LUX (LU)", benchmark:"MSCI All Country World Index Net"},
+    {name:"WCM Select Global Growth Equity", isin:"LU2169560799", ytd:-0.74, minimum:"USD 500,00", redemption:"D+3", administrator:"NATIXIS IM INTERNATIONAL (LU)", benchmark:"MSCI All Country World Index Net Total Return USD"},
+    {name:"JPM Global Select Equity", isin:"LU0070217475", ytd:-0.82, minimum:"USD 1.000,00", redemption:"D+3", administrator:"JP MORGAN AM (EUROPE) (LU)", benchmark:"MSCI World Index (Total Return Net)"}
   ]},
   {name:"Ações - EUA Crescimento", products:[
-    {name:"Loomis Sayles US Growth", isin:"LU1429558221", ytd:-1.24},
-    {name:"AB American Growth Portfolio", isin:"LU0079474960", ytd:4.42}
+    {name:"Loomis Sayles US Growth", isin:"LU1429558221", ytd:-5.25, minimum:"USD 1.000,00", redemption:"D+3", administrator:"NATIXIS IM INTERNATIONAL (LU)", benchmark:"S&P 500 TR"},
+    {name:"AB American Growth Portfolio", isin:"LU0079474960", ytd:-5.28, minimum:"USD 500,00", redemption:"D+3", administrator:"ALLIANCEBERNSTEIN (LU)", benchmark:"Russell 1000 Growth Index"}
   ]},
   {name:"Ações - EUA Valor", products:[
-    {name:"FTGF Clearbridge US Value Fund", isin:"IE00B19Z3581", ytd:10.58}
+    {name:"FTGF Clearbridge US Value Fund", isin:"IE00B19Z3581", ytd:11.59, minimum:"USD 500,00", redemption:"D+3", administrator:"FRANKLIN TEMPLETON IM LTD (IE)", benchmark:"Russell 1000 Value CH (EUR) Prior to 17 May 2021 S&P 500 CH (EUR)"}
   ]},
   {name:"Ações - EUA Blend", products:[
-    {name:"PIMCO US StockPLUS", isin:"IE00B1D7YP71", ytd:11.38},
-    {name:"T.Rowe Price US Structured Research Equity Fund", isin:"LU2954937806", ytd:12.42}
+    {name:"PIMCO US StockPLUS", isin:"IE00B1D7YP71", ytd:5.85, minimum:"USD 500,00", redemption:"D+3", administrator:"PIMCO GLOBAL ADVISORS (EUROPE) LTD (IE)", benchmark:"S&P 500 (SGD Hedged) Index"},
+    {name:"T.Rowe Price US Structured Research Equity Fund", isin:"LU2954937806", ytd:5.71, minimum:"USD 500,00", redemption:"D+3", administrator:"T ROWE PRICE GLOBAL INV SERVICES LTD (LU)", benchmark:"S&P 500 Net 30% Withholding Tax"}
   ]},
   {name:"Ações - EUA Blend 130/30", products:[
-    {name:"JP Morgan US Select Equity Plus", isin:"LU0292454872", ytd:7.88}
+    {name:"JP Morgan US Select Equity Plus", isin:"LU0292454872", ytd:-1.44, minimum:"USD 1.000,00", redemption:"D+3", administrator:"JP MORGAN AM (EUROPE) (LU)", benchmark:"S&P 500 Index (Total Return Net of 30% withholding tax)"}
   ]},
   {name:"Ações - EUA Small Cap", products:[
-    {name:"T.Rowe Price US Smaller Companies", isin:"LU0133096635", ytd:7.74}
+    {name:"T.Rowe Price US Smaller Companies", isin:"LU0133096635", ytd:14.74, minimum:"USD 500,00", redemption:"D+3", administrator:"T ROWE PRICE GLOBAL INV SERVICES LTD (LU)", benchmark:"Russell 2500 Net 30% Index"}
   ]},
   {name:"Ações - Europa", products:[
-    {name:"GS Europe CORE Portfolio", isin:"LU1599216030", ytd:8.35}
+    {name:"GS Europe CORE Portfolio", isin:"LU1599216030", ytd:9.32, minimum:"USD 500,00", redemption:"D+3", administrator:"GOLDMAN SACHS AM (LU)", benchmark:"MSCI Europe Index (Net TR) (PLN-Hedged)"}
   ]},
   {name:"Ações - Japão", products:[
-    {name:"Nomura Japan Strategic Value", isin:"IE00B3XBYN16", ytd:12.04},
-    {name:"Franklin Templeton Japan Fund", isin:"LU0231790832", ytd:11.96}
+    {name:"Nomura Japan Strategic Value", isin:"IE00B3XBYN16", ytd:0.59, minimum:"USD 500,00", redemption:"D+3", administrator:"NOMURA AM (IE)", benchmark:"Topix Index (gross of tax with dividends reinvested)"},
+    {name:"Franklin Templeton Japan Fund", isin:"LU0231790832", ytd:2.64, minimum:"USD 1.000,00", redemption:"D+3", administrator:"Não informado", benchmark:"Não informado"}
   ]},
   {name:"Ações - Mercados Emergentes", products:[
-    {name:"Wellington Emerging Markets Research", isin:"LU1366343215", ytd:27.27},
-    {name:"Robeco QI Emerging Markets", isin:"LU0565011698", ytd:28.48},
-    {name:"Wellington Asia Technology", isin:"LU1751454437", ytd:37.44},
-    {name:"Schroder Asian Opportunities", isin:"LU0106259558", ytd:26.60}
+    {name:"Wellington Emerging Markets Research", isin:"LU1366343215", ytd:5.77, minimum:"USD 500,00", redemption:"D+3", administrator:"WELLINGTON LUX (LU)", benchmark:"MSCI Emerging Markets Index"},
+    {name:"Robeco QI Emerging Markets", isin:"LU0565011698", ytd:9.3, minimum:"USD 500,00", redemption:"D+3", administrator:"ROBECO INST AM (LU)", benchmark:"MSCI Emerging Markets Index (Net Return, USD)"},
+    {name:"Wellington Asia Technology", isin:"LU1751454437", ytd:4.21, minimum:"USD 1.000,00", redemption:"D+3", administrator:"Não informado", benchmark:"Não informado"},
+    {name:"Schroder Asian Opportunities", isin:"LU0106259558", ytd:7.43, minimum:"USD 1.000,00", redemption:"D+3", administrator:"SCHRODER IM EUROPE (LU)", benchmark:"MSCI AC Asia ex Japan (Net TR) Index"}
   ]},
   {name:"Ações - Setores", products:[
-    {name:"Blackrock World Technology", isin:"LU0056508442", ytd:36.97},
-    {name:"BlueBox Funds Global Technology", isin:"LU1793345262", ytd:28.00},
-    {name:"Janus Henderson Global Life Science", isin:"IE0009355771", ytd:6.09},
-    {name:"AB International Health Care", isin:"LU0058720904", ytd:4.65}
+    {name:"Blackrock World Technology", isin:"LU0056508442", ytd:2.87, minimum:"USD 1.000,00", redemption:"D+3", administrator:"BLACKROCK LUX (LU)", benchmark:"MSCI All Country World Information Technology"},
+    {name:"BlueBox Funds Global Technology", isin:"LU1793345262", ytd:9.48, minimum:"USD 1.000,00", redemption:"D+3", administrator:"Não informado", benchmark:"Não informado"},
+    {name:"Janus Henderson Global Life Science", isin:"IE0009355771", ytd:15.73, minimum:"USD 500,00", redemption:"D+3", administrator:"HENDERSON MGMNT (LU)", benchmark:"MSCI World Health Care Index"},
+    {name:"AB International Health Care", isin:"LU0058720904", ytd:12.08, minimum:"USD 500,00", redemption:"D+3", administrator:"ALLIANCEBERNSTEIN (LU)", benchmark:"MSCI World Health Care Index"}
   ]},
   {name:"Ações - Temáticos", products:[
-    {name:"Pictet - Robotics", isin:"LU1279333675", ytd:29.84}
+    {name:"Pictet - Robotics", isin:"LU1279333675", ytd:7.26, minimum:"USD 500,00", redemption:"D+2", administrator:"PICTET AM (EUROPE) (LU)", benchmark:"MSCI AC World"}
   ]},
   {name:"REITs", products:[
-    {name:"Janus Henderson Global Property", isin:"LU0209137388", ytd:3.78},
-    {name:"Nordea 1 - Global Real Estate", isin:"LU0705260189", ytd:3.53}
+    {name:"Janus Henderson Global Property", isin:"LU0209137388", ytd:7.45, minimum:"USD 500,00", redemption:"D+3", administrator:"HENDERSON GLOBAL INV LTD (LU)", benchmark:"FTSE EPRA Nareit Developed Index"},
+    {name:"Nordea 1 - Global Real Estate", isin:"LU0705260189", ytd:6.29, minimum:"USD 500,00", redemption:"D+3", administrator:"NORDEA INV FUNDS (LU)", benchmark:"FTSE EPRA/NAREIT Developed - Net Total Return Index"}
   ]},
   {name:"Multi Ativos", products:[
-    {name:"BTG Pactual Sicav Balanced Fund", isin:"LU2451829373", ytd:1.89, minimum:"USD 1.000,00", redemption:"D+2/D+6"},
-    {name:"Blackrock ESG Multi Asset", isin:"LU0494093205", ytd:9.17}
+    {name:"BTG Pactual Sicav Balanced Fund", isin:"LU2451829373", ytd:-0.49, minimum:"USD 500,00", redemption:"D+6", administrator:"BTG PACTUAL EUROPE AM S.A. (LU)", benchmark:"Não informado"},
+    {name:"Blackrock ESG Multi Asset", isin:"LU0494093205", ytd:8.13, minimum:"USD 1.000,00", redemption:"D+3", administrator:"BLACKROCK LUX (LU)", benchmark:"25% MSCI World Index, 25% MSCI World Index hedged to EUR, 50% Bloomberg Global Aggregate Bond Index hedged to EUR"}
   ]},
   {name:"Alternativos Líquidos - Long Short Equity", products:[
-    {name:"Pictet TR - Atlas", isin:"LU1433232003", ytd:3.65},
-    {name:"Schroder GAIA Egerton", isin:"LU0548376150", ytd:2.60},
-    {name:"AQR Delphi L/S Equity", isin:"LU1842781202", ytd:12.65}
+    {name:"Pictet TR - Atlas", isin:"LU1433232003", ytd:4.44, minimum:"USD 500,00", redemption:"D+3", administrator:"PICTET AM (EUROPE) (LU)", benchmark:"Euro Short Term Rate (€STR)"},
+    {name:"Schroder GAIA Egerton", isin:"LU0548376150", ytd:2.60, minimum:"USD 1.000,00", redemption:"D+6", administrator:"SCHRODER IM EUROPE (LU)", benchmark:"MSCI World (Net TR) Local Currency Index"},
+    {name:"AQR Delphi L/S Equity", isin:"LU1842781202", ytd:15.52, minimum:"USD 500,00", redemption:"D+6", administrator:"Não informado", benchmark:"Não informado"}
   ]},
   {name:"Alternativos Líquidos - EUA Baixa Volatilidade", products:[
-    {name:"JP Morgan US Hedged (Low Vol Fund)", isin:"LU1297690502", ytd:-0.15}
+    {name:"JP Morgan US Hedged (Low Vol Fund)", isin:"LU1297690502", ytd:-2.96, minimum:"USD 1.000,00", redemption:"D+3", administrator:"JP MORGAN AM (EUROPE) (LU)", benchmark:"S&P 500 Index (Total Return Net of 30% withholding tax)"}
   ]},
   {name:"Alternativos Líquidos - Event Driven", products:[
-    {name:"Blackrock Global Event Driven", isin:"LU1251620883", ytd:2.40}
+    {name:"Blackrock Global Event Driven", isin:"LU1251620883", ytd:5.37, minimum:"USD 1.000,00", redemption:"D+3", administrator:"BLACKROCK LUX (LU)", benchmark:"ICE BofAML 3-MO US Treasury Bill Index"}
   ]},
   {name:"Alternativos Líquidos - Multiestrategia", products:[
-    {name:"Schroder GAIA Wellington Pagosa", isin:"LU1732474868", ytd:0.53}
+    {name:"Schroder GAIA Wellington Pagosa", isin:"LU1732474868", ytd:1.19, minimum:"USD 1.000,00", redemption:"D+6", administrator:"SCHRODER IM EUROPE (LU)", benchmark:"Secured Overnight Financing Rate"}
   ]}
 ];
 
@@ -191,14 +191,20 @@ function renderFundCard(group, fund) {
   if (fund.minimum) details.push(`<div class="stat"><dt class="stat__label">Aporte mínimo</dt><dd class="stat__value">${fund.minimum}</dd></div>`);
   if (fund.redemption) details.push(`<div class="stat"><dt class="stat__label">Resgate</dt><dd class="stat__value">${fund.redemption}</dd></div>`);
 
+  const info = [["Administrador", fund.administrator], ["Benchmark", fund.benchmark]]
+    .filter(([, value]) => value)
+    .map(([label, value]) => `<div class="stat"><dt class="stat__label">${label}</dt><dd class="stat__value">${value}</dd></div>`)
+    .join("");
+
   return `
-    <article class="card">
+    <article class="card card--fund">
       <div class="card__head">
         <span class="card__eyebrow">${group.name}</span>
         <h4 class="card__title card__title--sm">${fund.name}</h4>
       </div>
       ${performanceMarkup}
       <dl class="stats stats--2">${details.join("")}</dl>
+      <dl class="fund-info">${info}</dl>
     </article>`;
 }
 
@@ -575,38 +581,38 @@ renderPlatformEtfs("europa-panel-etfs", europaEtfGroups, "Confira na plataforma 
 
 const contasFixedIncomeGroups = [
   {name:"Títulos Soberanos", products:[
-    ["United States of America","Governo (Soberano)","T","4.250%","15/01/2028","4.21%","1.21","Aa1 / - / AA+u","100","70.744 MM","EUA","US91282CMF58"],
-    ["United States of America","Governo (Soberano)","T","3.500%","15/12/2028","4.46%","2.05","Aa1 / - / AA+u","100","57.955 MM","EUA","US91282CPP04"],
-    ["United States of America","Governo (Soberano)","T","4.125%","30/11/2029","4.60%","2.87","Aa1 / - / AA+u","100","74.761 MM","EUA","US91282CMA61"],
-    ["United States of America","Governo (Soberano)","T","3.625%","31/10/2030","4.69%","3.65","Aa1 / - / AA+u","100","73.302 MM","EUA","US91282CPD73"],
-    ["United States of America","Governo (Soberano)","T","1.380%","15/11/2031","4.78%","4.77","Aa1 / - / AA+u","100","144.572 MM","EUA","US91282CDJ71"],
-    ["United States of America","Governo (Soberano)","T","3.750%","31/10/2032","4.81%","5.22","Aa1 / - / AA+u","100","46.526 MM","EUA","US91282CPF22"],
-    ["United States of America","Governo (Soberano)","T","4.250%","30/06/2033","4.87%","5.68","Aa1 / - / AA+u","100","50.587 MM","EUA","US91282CQW46"],
-    ["United States of America","Governo (Soberano)","T","4.375%","15/05/2036","5.04%","7.53","Aa1 / - / AA+u","100","134.018 MM","EUA","US91282CQQ77"]
+    ["United States of America","Governo (Soberano)","T","4.250%","15/01/2028","4.65%","1.21","Aa1 / - / AA+u","100","70.744 MM","EUA","US91282CMF58"],
+    ["United States of America","Governo (Soberano)","T","3.500%","15/12/2028","4.71%","2.05","Aa1 / - / AA+u","100","57.955 MM","EUA","US91282CPP04"],
+    ["United States of America","Governo (Soberano)","T","4.125%","30/11/2029","4.71%","2.87","Aa1 / - / AA+u","100","74.761 MM","EUA","US91282CMA61"],
+    ["United States of America","Governo (Soberano)","T","3.625%","31/10/2030","4.72%","3.65","Aa1 / - / AA+u","100","73.302 MM","EUA","US91282CPD73"],
+    ["United States of America","Governo (Soberano)","T","1.380%","15/11/2031","4.75%","4.77","Aa1 / - / AA+u","100","144.572 MM","EUA","US91282CDJ71"],
+    ["United States of America","Governo (Soberano)","T","3.750%","31/10/2032","4.79%","5.22","Aa1 / - / AA+u","100","46.526 MM","EUA","US91282CPF22"],
+    ["United States of America","Governo (Soberano)","T","4.250%","30/06/2033","4.81%","5.68","Aa1 / - / AA+u","100","50.587 MM","EUA","US91282CQW46"],
+    ["United States of America","Governo (Soberano)","T","4.375%","15/05/2036","4.92%","7.53","Aa1 / - / AA+u","100","134.018 MM","EUA","US91282CQQ77"]
   ]},
   {name:"Títulos Corporativos", products:[
-    ["Walt Disney Co/The","Media","DIS","2.650%","13/01/2031","91.19","5.02%","3.83","A2 / A / WD","Sr Unsecured","EUA","2.000","1.750 MM","US254687FX90"],
-    ["McDonald's Corp","Retail","MCD","4.400%","12/02/2031","97.73","5.00%","3.78","Baa1 / BBB+ / -","Sr Unsecured","EUA","2.000","2.500 MM","US58013MGB46"],
-    ["Coca-Cola Co/The","Beverages","KO","1.375%","15/03/2031","86.55","4.85%","4.10","A1 / A+ / WD","Sr Unsecured","EUA","2.000","1.300 MM","US191216DE73"],
-    ["HCA Healthcare Inc","Healthcare-Services","HCA","5.450%","01/04/2031","100.29","5.37%","3.83","Baa2 / BBB / -","Sr Unsecured","EUA","2.000","1.750 MM","US404119CT49"],
-    ["Berkshire Hathaway Inc","Insurance","BRK","2.875%","15/03/2032","90.84","4.84%","4.82","Aa2 / AA / A+u","Sr Unsecured","EUA","2.000","1.000 MM","US084664DA63"],
-    ["Dell Technologies Inc","Computers","DELL","4.750%","06/10/2032","94.76","5.81%","5.01","Baa2 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","3.250 MM","US24703DBT72"],
-    ["Morgan Stanley","Banks","MS","6.342%","18/10/2033","103.77","5.59%","4.89","A1 / A- / A+","Sr Unsecured","EUA","2.000","1.250 MM","US61747YEY77"],
-    ["Meta Platforms Inc","Internet","META","6.250%","15/11/2033","101.21","6.03%","5.50","Aa3 / AA- / -","Sr Unsecured","EUA","1.000","3.000 MM","US30303MAN20"],
-    ["Eli Lilly & Co","Pharmaceuticals","LLY","4.650%","20/05/2033","97.03","5.19%","5.41","Aa3 / AA- / -","Sr Unsecured","EUA","2.000","1.250 MM","US532457DM76"],
-    ["Alphabet Inc","Internet","GOOGL","5.200%","15/08/2033","98.85","5.40%","5.54","Aa2 / AA+ / -","Sr Unsecured","EUA","2.000","2.500 MM","US02079KCR68"],
-    ["Goldman Sachs Group","Banks","GS","5.094%","20/04/2034","96.61","5.73%","5.37","A2 / BBB+ / A","Sr Unsecured","EUA","1.000","3.000 MM","US38141GF251"],
-    ["T-Mobile US Inc","Telecommunications","TMUS","5.300%","15/05/2035","96.20","5.87%","6.53","Baa1 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.000 MM","US87264ADT97"],
-    ["Amazon.com Inc","Internet","AMZN","4.875%","13/03/2036","94.12","5.70%","7.27","A1 / AA / AA-","Sr Unsecured","EUA","2.000","1.748 MM","US023135DF00"],
-    ["NVIDIA Corp","Semiconductors","NVDA","4.950%","15/06/2036","93.60","5.83%","7.29","Aa1 / AA / -","Sr Unsecured","EUA","2.000","4.000 MM","US67066GAT13"]
+    ["Walt Disney Co/The","Media","DIS","2.650%","13/01/2031","91.19","5.17%","3.83","A2 / A / WD","Sr Unsecured","EUA","2.000","1.750 MM","US254687FX90"],
+    ["McDonald's Corp","Retail","MCD","4.400%","12/02/2031","97.73","5.12%","3.78","Baa1 / BBB+ / -","Sr Unsecured","EUA","2.000","2.500 MM","US58013MGB46"],
+    ["Coca-Cola Co/The","Beverages","KO","1.375%","15/03/2031","86.55","4.99%","4.10","A1 / A+ / WD","Sr Unsecured","EUA","2.000","1.300 MM","US191216DE73"],
+    ["HCA Healthcare Inc","Healthcare-Services","HCA","5.450%","01/04/2031","100.29","5.54%","3.83","Baa2 / BBB / -","Sr Unsecured","EUA","2.000","1.750 MM","US404119CT49"],
+    ["Berkshire Hathaway Inc","Insurance","BRK","2.875%","15/03/2032","90.84","4.92%","4.82","Aa2 / AA / A+u","Sr Unsecured","EUA","2.000","1.000 MM","US084664DA63"],
+    ["Dell Technologies Inc","Computers","DELL","4.750%","06/10/2032","94.76","5.83%","5.01","Baa2 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","3.250 MM","US24703DBT72"],
+    ["Morgan Stanley","Banks","MS","6.342%","18/10/2033","103.77","5.69%","4.89","A1 / A- / A+","Sr Unsecured","EUA","2.000","1.250 MM","US61747YEY77"],
+    ["Meta Platforms Inc","Internet","META","6.250%","15/11/2033","101.21","6.00%","5.50","Aa3 / AA- / -","Sr Unsecured","EUA","1.000","3.000 MM","US30303MAN20"],
+    ["Eli Lilly & Co","Pharmaceuticals","LLY","4.650%","20/05/2033","97.03","5.25%","5.41","Aa3 / AA- / -","Sr Unsecured","EUA","2.000","1.250 MM","US532457DM76"],
+    ["Alphabet Inc","Internet","GOOGL","5.200%","15/08/2033","98.85","5.50%","5.54","Aa2 / AA+ / -","Sr Unsecured","EUA","2.000","2.500 MM","US02079KCR68"],
+    ["Goldman Sachs Group","Banks","GS","5.094%","20/04/2034","96.61","5.79%","5.37","A2 / BBB+ / A","Sr Unsecured","EUA","1.000","3.000 MM","US38141GF251"],
+    ["T-Mobile US Inc","Telecommunications","TMUS","5.300%","15/05/2035","96.20","5.92%","6.53","Baa1 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.000 MM","US87264ADT97"],
+    ["Amazon.com Inc","Internet","AMZN","4.875%","13/03/2036","94.12","5.77%","7.27","A1 / AA / AA-","Sr Unsecured","EUA","2.000","1.748 MM","US023135DF00"],
+    ["NVIDIA Corp","Semiconductors","NVDA","4.950%","15/06/2036","93.60","5.87%","7.29","Aa1 / AA / -","Sr Unsecured","EUA","2.000","4.000 MM","US67066GAT13"]
   ]},
   {name:"Títulos Corporativos Emergentes", products:[
-    ["Banco Bradesco SA","Banks","BRADES","5.375%","20/01/2031","97.17","6.15%","3.62","Ba1 / BB / -","Sr Unsecured","KY","200.000","700 MM","US05947LBD91"],
-    ["Banco do Brasil SA","Banks","BANBRA","5.625%","23/10/2031","96.86","6.37%","4.22","Ba1 / - / BB","Sr Unsecured","KY","200.000","650 MM","USP3772WAL65"],
-    ["Suzano SA","Pulp & Paper","SUZANO","3.125%","15/01/2032","87.74","5.91%","4.59","- / BBB- / BBB-","Sr Unsecured","BR","200.000","500 MM","US86964WAK80"],
-    ["Vale SA","Mining","VALEBZ","6.125%","12/06/2033","101.61","5.82%","5.07","Baa2 / BBB / BBB+","Sr Unsecured","BR","200.000","1.000 MM","US91911TAR41"],
-    ["Petroleo Brasileiro SA","Oil & Gas","PETBRA","6.500%","03/07/2033","101.23","6.26%","5.05","Ba1 / BB / BB","Sr Unsecured","NL","200.000","1.000 MM","US71647NBK46"],
-    ["Embraer SA","Aerospace/Defense","EMBRBZ","5.980%","11/02/2035","101.48","5.75%","6.20","- / BBB / BBB","Sr Unsecured","NL","200.000","1.500 MM","US29082HAE27"]
+    ["Banco Bradesco SA","Banks","BRADES","5.375%","20/01/2031","97.17","6.00%","3.62","Ba1 / BB / -","Sr Unsecured","KY","200.000","700 MM","US05947LBD91"],
+    ["Banco do Brasil SA","Banks","BANBRA","5.625%","23/10/2031","96.86","6.61%","4.22","Ba1 / - / BB","Sr Unsecured","KY","200.000","650 MM","USP3772WAL65"],
+    ["Suzano SA","Pulp & Paper","SUZANO","3.125%","15/01/2032","87.74","6.05%","4.59","- / BBB- / BBB-","Sr Unsecured","BR","200.000","500 MM","US86964WAK80"],
+    ["Vale SA","Mining","VALEBZ","6.125%","12/06/2033","101.61","6.01%","5.07","Baa2 / BBB / BBB+","Sr Unsecured","BR","200.000","1.000 MM","US91911TAR41"],
+    ["Petroleo Brasileiro SA","Oil & Gas","PETBRA","6.500%","03/07/2033","101.23","6.34%","5.05","Ba1 / BB / BB","Sr Unsecured","NL","200.000","1.000 MM","US71647NBK46"],
+    ["Embraer SA","Aerospace/Defense","EMBRBZ","5.980%","11/02/2035","101.48","5.82%","6.20","- / BBB / BBB","Sr Unsecured","NL","200.000","1.500 MM","US29082HAE27"]
   ]}
 ];
 
@@ -614,25 +620,25 @@ const usFixedIncomeGroups = [
   contasFixedIncomeGroups[0],
   {name:"Títulos Corporativos", products:[
     ["Costco Wholesale Corp","Retail","COST","1.600%","20/04/2030","89.37","4.92%","3.33","Aa3 / AA / AA","Sr Unsecured","EUA","2.000","1.750 MM","US22160KAP03"],
-    ["Walt Disney Co/The","Media","DIS","2.650%","13/01/2031","90.45","5.18%","3.91","A2 / A / WD","Sr Unsecured","EUA","2.000","2.500 MM","US254687FX90"],
-    ["Coca-Cola Co/The","Beverages","KO","1.375%","15/03/2031","85.53","5.06%","4.19","A1 / A+ / WD","Sr Unsecured","EUA","2.000","1.300 MM","US191216DE73"],
-    ["HCA Healthcare Inc","Healthcare-Services","HCA","5.450%","01/04/2031","99.48","5.58%","3.92","Baa2 / BBB / -","Sr Unsecured","EUA","2.000","1.750 MM","US404119CT49"],
-    ["Berkshire Hathaway Inc","Insurance","BRK","2.875%","15/03/2032","89.47","5.12%","4.90","Aa2 / AA / A+u","Sr Unsecured","EUA","2.000","1.000 MM","US084664DA63"],
-    ["Bank of America Corp","Banks","BAC","4.695%","23/04/2032","96.38","5.51%","3.93","A1 / A- / AA-","Sr Unsecured","EUA","2.000","3.250 MM","US06051GNA30"],
-    ["Dell Technologies Inc","Computers","DELL","4.750%","06/10/2032","95.18","5.71%","5.11","Baa2 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.250 MM","US24703DBT72"],
-    ["Morgan Stanley","Banks","MS","6.342%","18/10/2033","102.50","5.84%","4.82","A1 / A- / A+","Sr Unsecured","EUA","1.000","3.000 MM","US61747YEY77"],
-    ["Eli Lilly & Co","Pharmaceuticals","LLY","4.650%","20/05/2033","95.57","5.46%","5.49","Aa3 / AA- / -","Sr Unsecured","EUA","2.000","1.250 MM","US532457DM76"],
-    ["Alphabet Inc","Internet","GOOGL","5.200%","15/08/2033","97.71","5.61%","5.62","Aa2 / AA+ / -","Sr Unsecured","EUA","2.000","2.500 MM","US02079KCR68"],
-    ["Goldman Sachs Group","Banks","GS","5.094%","20/04/2034","95.18","5.92%","5.31","A2 / BBB+ / A","Sr Unsecured","EUA","1.000","3.000 MM","US38141GF251"],
-    ["T-Mobile US Inc","Telecommunications","TMUS","5.300%","15/05/2035","94.74","6.09%","6.60","Baa1 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.000 MM","US87264ADT97"],
-    ["Amazon.com Inc","Internet","AMZN","4.875%","13/03/2036","92.15","5.98%","7.32","A1 / AA / AA-","Sr Unsecured","EUA","2.000","1.748 MM","US023135DF00"],
-    ["NVIDIA Corp","Semiconductors","NVDA","4.950%","15/06/2036","92.77","5.94%","7.37","Aa1 / AA / -","Sr Unsecured","EUA","2.000","4.000 MM","US67066GAT13"]
+    ["Walt Disney Co/The","Media","DIS","2.650%","13/01/2031","90.45","5.17%","3.91","A2 / A / WD","Sr Unsecured","EUA","2.000","2.500 MM","US254687FX90"],
+    ["Coca-Cola Co/The","Beverages","KO","1.375%","15/03/2031","85.53","4.99%","4.19","A1 / A+ / WD","Sr Unsecured","EUA","2.000","1.300 MM","US191216DE73"],
+    ["HCA Healthcare Inc","Healthcare-Services","HCA","5.450%","01/04/2031","99.48","5.54%","3.92","Baa2 / BBB / -","Sr Unsecured","EUA","2.000","1.750 MM","US404119CT49"],
+    ["Berkshire Hathaway Inc","Insurance","BRK","2.875%","15/03/2032","89.47","4.92%","4.90","Aa2 / AA / A+u","Sr Unsecured","EUA","2.000","1.000 MM","US084664DA63"],
+    ["Bank of America Corp","Banks","BAC","4.695%","23/04/2032","96.38","5.49%","3.93","A1 / A- / AA-","Sr Unsecured","EUA","2.000","3.250 MM","US06051GNA30"],
+    ["Dell Technologies Inc","Computers","DELL","4.750%","06/10/2032","95.18","5.83%","5.11","Baa2 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.250 MM","US24703DBT72"],
+    ["Morgan Stanley","Banks","MS","6.342%","18/10/2033","102.50","5.69%","4.82","A1 / A- / A+","Sr Unsecured","EUA","1.000","3.000 MM","US61747YEY77"],
+    ["Eli Lilly & Co","Pharmaceuticals","LLY","4.650%","20/05/2033","95.57","5.25%","5.49","Aa3 / AA- / -","Sr Unsecured","EUA","2.000","1.250 MM","US532457DM76"],
+    ["Alphabet Inc","Internet","GOOGL","5.200%","15/08/2033","97.71","5.50%","5.62","Aa2 / AA+ / -","Sr Unsecured","EUA","2.000","2.500 MM","US02079KCR68"],
+    ["Goldman Sachs Group","Banks","GS","5.094%","20/04/2034","95.18","5.79%","5.31","A2 / BBB+ / A","Sr Unsecured","EUA","1.000","3.000 MM","US38141GF251"],
+    ["T-Mobile US Inc","Telecommunications","TMUS","5.300%","15/05/2035","94.74","5.92%","6.60","Baa1 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.000 MM","US87264ADT97"],
+    ["Amazon.com Inc","Internet","AMZN","4.875%","13/03/2036","92.15","5.77%","7.32","A1 / AA / AA-","Sr Unsecured","EUA","2.000","1.748 MM","US023135DF00"],
+    ["NVIDIA Corp","Semiconductors","NVDA","4.950%","15/06/2036","92.77","5.87%","7.37","Aa1 / AA / -","Sr Unsecured","EUA","2.000","4.000 MM","US67066GAT13"]
   ]},
   {name:"Títulos Corporativos Emergentes", products:[
     ["PRIO SA/Brazil","Oil & Gas","PRIOBZ","6.750%","15/10/2030","98.21","7.28%","3.37","Ba2 / - / BB+","Sr Unsecured","LU","200.000","700 MM","USL7S62BAA03"],
-    ["LD Celulose SA","Pulp & Paper","LNZAV","7.950%","26/01/2032","102.85","7.15%","3.47","Ba3 / - / BB","Secured / 1st lien","AT","200.000","650 MM","USA4S42PAA32"],
+    ["LD Celulose SA","Pulp & Paper","LNZAV","7.950%","26/01/2032","102.85","6.11%","3.47","Ba3 / - / BB","Secured / 1st lien","AT","200.000","650 MM","USA4S42PAA32"],
     ["FS Industria De Biocomb","Alternate Energy","FSBIOE","8.625%","25/06/2033","92.80","10.14%","4.71","B1 / - / B+","Sr Unsecured","LU","200.000","500 MM","USL40756AG06"],
-    ["Minerva SA/Brazil","Food","BEEFBZ","8.875%","13/09/2033","92.95","10.33%","4.87","- / BB / BB","Sr Unsecured","LU","200.000","1.000 MM","USL6401PAM51"],
+    ["Minerva SA/Brazil","Food","BEEFBZ","8.875%","13/09/2033","92.95","11.70%","4.87","- / BB / BB","Sr Unsecured","LU","200.000","1.000 MM","USL6401PAM51"],
     ["Grupo Nutresa SA","Food","NUTRES","9.000%","12/05/2035","106.06","7.99%","5.60","Baa3 / - / BB+","Sr Unsecured","CO","200.000","1.500 MM","USP4R21KAB22"],
     ["BBVA Mexico SA","Banks","BBVASM","8.125%","08/01/2039","103.25","7.53%","5.26","Baa3 / - / BB+","Subordinated","US","200.000","900 MM","USP1S81BAB48"]
   ]}

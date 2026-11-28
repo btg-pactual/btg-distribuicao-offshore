@@ -30,7 +30,7 @@
       <div class="section-title">
         <h2 id="fundos-globais">Fundos Globais</h2>
       </div>
-      <div class="grid grid--3 grid--top">
+      <div class="grid grid--3 grid--funds">
         <article class="card">
           <div class="card__head">
             <span class="badge badge--purple">Long/Short</span>
@@ -43,7 +43,7 @@
           <p class="card__desc">Fundo Long/Short global com gestão fundamentalista, que busca capturar a valorização de empresas globais e reduzir a dependência do movimento geral do mercado.</p>
           <figure class="chart">
             <img src="./schroder-gaia-egerton-setores.png" alt="Exposição short, long e líquida por setor do fundo Schroder Gaia Egerton"/>
-            <a class="chart__zoom" href="./schroder-gaia-egerton-setores.png" target="_blank" rel="noopener">Ampliar gráfico</a>
+            <button type="button" class="chart__zoom" popovertarget="grafico-1">Ampliar gráfico</button>
           </figure>
           <div class="stats stats--2">
             <div class="stat"><span class="stat__label">Aporte mínimo</span><span class="stat__value">USD 1.000,00</span></div>
@@ -63,7 +63,7 @@
           <p class="card__desc">Estratégia de alocação internacional com foco em crédito global, gerenciada ativamente pela equipe de Portfolio Solutions do BTG Pactual. O fundo investe em fundos mútuos, ETFs e títulos diretos de crédito, com o objetivo de gerar renda e apreciação do capital no longo prazo.</p>
           <figure class="chart">
             <img src="./btg-global-credit-subestrategia.png" alt="Composição por subestratégia e classificação de crédito do fundo Global Credit"/>
-            <a class="chart__zoom" href="./btg-global-credit-subestrategia.png" target="_blank" rel="noopener">Ampliar gráfico</a>
+            <button type="button" class="chart__zoom" popovertarget="grafico-2">Ampliar gráfico</button>
           </figure>
           <div class="stats stats--2">
             <div class="stat"><span class="stat__label">Aporte mínimo</span><span class="stat__value">USD 1.000,00</span></div>
@@ -84,7 +84,7 @@
           <p class="card__desc">Estratégia global de alocação com foco em mercados globais de ações, gerenciada ativamente pela equipe de Portfolio Solutions do BTG Pactual. O fundo investe estrategicamente em fundos mútuos de ações, ETFs e ações diretas em regiões e setores. O objetivo é alcançar a valorização do capital a longo prazo por meio de exposição diversificada a mercados desenvolvidos e emergentes.</p>
           <figure class="chart">
             <img src="./btg-global-equities-alocacao.png" alt="Alocação regional e setorial do fundo Global Equities"/>
-            <a class="chart__zoom" href="./btg-global-equities-alocacao.png" target="_blank" rel="noopener">Ampliar gráfico</a>
+            <button type="button" class="chart__zoom" popovertarget="grafico-3">Ampliar gráfico</button>
           </figure>
           <div class="stats stats--2">
             <div class="stat"><span class="stat__label">Aporte mínimo</span><span class="stat__value">USD 1.000,00</span></div>
@@ -101,16 +101,22 @@
       <div class="grid grid--2 grid--top">
         <article class="card">
           <div class="card__head">
-            <span class="badge badge--blue">Telecomunicações</span>
-            <h3 class="card__title">T-Mobile US Inc.</h3>
+            <span class="badge badge--blue">Computadores</span>
+            <h3 class="card__title">Dell Technologies Inc</h3>
           </div>
           <div class="metric">
-            <span class="metric__value is-positive">6,11% a.a.</span>
+            <span class="metric__value is-positive">5,83% a.a.</span>
             <span class="metric__label">Retorno indicativo</span>
           </div>
           <div class="stats">
-            <div class="stat"><span class="stat__label">Vencimento</span><span class="stat__value">15/05/2035</span></div>
-            <div class="stat stat--full"><span class="stat__label">ISIN</span><span class="isin">US87264ADT97</span></div>
+            <div class="stat"><span class="stat__label">Vencimento</span><span class="stat__value">06/10/2032</span></div>
+            <div class="stat stat--full"><span class="stat__label">ISIN</span><span class="isin">US24703DBT72</span></div>
+          </div>
+          <div class="company">
+            <span class="company__title">Informações da empresa</span>
+            <button type="button" class="company__thumb" popovertarget="dell" aria-label="Ampliar informações de Dell Technologies Inc">
+              <img src="./dell-technologies-dados.jpg" alt="Resumo de Dell Technologies Inc"/>
+            </button>
           </div>
         </article>
         <article class="card">
@@ -119,12 +125,18 @@
             <h3 class="card__title">Morgan Stanley</h3>
           </div>
           <div class="metric">
-            <span class="metric__value is-positive">5,82% a.a.</span>
+            <span class="metric__value is-positive">5,69% a.a.</span>
             <span class="metric__label">Retorno indicativo</span>
           </div>
           <div class="stats">
             <div class="stat"><span class="stat__label">Vencimento</span><span class="stat__value">18/10/2033</span></div>
             <div class="stat stat--full"><span class="stat__label">ISIN</span><span class="isin">US61747YEY77</span></div>
+          </div>
+          <div class="company">
+            <span class="company__title">Informações da empresa</span>
+            <button type="button" class="company__thumb" popovertarget="morgan-stanley" aria-label="Ampliar informações de Morgan Stanley">
+              <img src="./morgan-stanley-dados.jpg" alt="Resumo de Morgan Stanley"/>
+            </button>
           </div>
         </article>
       </div>
@@ -133,6 +145,28 @@
       <strong>MATERIAL DE USO INTERNO, NÃO ENVIAR AOS CLIENTES</strong><br />
       <strong>TAXAS INDICATIVAS. ACESSE A PLATAFORMA PARA CONFERIR AS TAXAS ATUALIZADAS.</strong>
     </p>
+
+    <!-- Imagens ampliadas -->
+    <div id="grafico-1" popover class="modal modal--chart">
+      <div class="modal__bar"><strong>Schroder Gaia Egerton</strong><button type="button" class="btn" popovertarget="grafico-1" popovertargetaction="hide">Fechar ✕</button></div>
+      <img src="./schroder-gaia-egerton-setores.png" alt="Exposição short, long e líquida por setor do fundo Schroder Gaia Egerton" loading="lazy"/>
+    </div>
+    <div id="grafico-2" popover class="modal modal--chart">
+      <div class="modal__bar"><strong>BTG Pactual SICAV Global Credit Fund</strong><button type="button" class="btn" popovertarget="grafico-2" popovertargetaction="hide">Fechar ✕</button></div>
+      <img src="./btg-global-credit-subestrategia.png" alt="Composição por subestratégia e classificação de crédito do fundo Global Credit" loading="lazy"/>
+    </div>
+    <div id="grafico-3" popover class="modal modal--chart">
+      <div class="modal__bar"><strong>BTG Pactual SICAV Global Equities</strong><button type="button" class="btn" popovertarget="grafico-3" popovertargetaction="hide">Fechar ✕</button></div>
+      <img src="./btg-global-equities-alocacao.png" alt="Alocação regional e setorial do fundo Global Equities" loading="lazy"/>
+    </div>
+    <div id="dell" popover class="modal">
+      <div class="modal__bar"><strong>Dell Technologies Inc</strong><button type="button" class="btn" popovertarget="dell" popovertargetaction="hide">Fechar ✕</button></div>
+      <img src="./dell-technologies-dados.jpg" alt="Informações detalhadas de Dell Technologies Inc" loading="lazy"/>
+    </div>
+    <div id="morgan-stanley" popover class="modal">
+      <div class="modal__bar"><strong>Morgan Stanley</strong><button type="button" class="btn" popovertarget="morgan-stanley" popovertargetaction="hide">Fechar ✕</button></div>
+      <img src="./morgan-stanley-dados.jpg" alt="Informações detalhadas de Morgan Stanley" loading="lazy"/>
+    </div>
 </main>
 </body>
 </html>

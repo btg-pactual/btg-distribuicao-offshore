@@ -556,3 +556,25 @@ a:hover { color: var(--azul-escuro); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* 12. PIPELINE OFFSHORE: ALINHAMENTO E IMAGENS AMPLIÁVEIS ------------- */
+/* Fundos Globais: mesma altura e blocos alinhados */
+.grid--funds > .card{display:grid;grid-template-rows:subgrid;grid-row:span 5;height:auto;row-gap:18px;grid-template-columns:minmax(0,1fr)}
+.grid--funds .chart{display:flex;flex-direction:column;align-items:center;justify-content:space-between}
+.grid--funds .chart img{height:220px;object-fit:contain;background:#fff}
+.grid--funds .stats{margin-top:0}
+button.chart__zoom{font-family:inherit;cursor:pointer;min-height:40px}
+/* Renda fixa: miniatura clicável */
+.company{border-top:1px solid var(--linha);padding-top:16px;display:flex;flex-direction:column;gap:10px}
+.company__title{font-size:14px;font-weight:700}
+.company__thumb{display:block;width:100%;padding:8px;background:var(--fundo);border:1px solid var(--borda);border-radius:10px;cursor:zoom-in}
+.company__thumb:hover{border-color:var(--azul)}
+.company__thumb img{display:block;width:100%;height:auto}
+/* Janela de imagem ampliada */
+.modal{width:min(1400px,96vw);max-height:92vh;padding:0;border:0;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.35);overflow:auto}
+.modal--chart{width:min(1000px,96vw)}
+.modal::backdrop{background:rgba(10,20,50,.75)}
+.modal__bar{position:sticky;top:0;left:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 16px;background:#fff;border-bottom:1px solid var(--borda)}
+.modal img{display:block;width:100%;height:auto}
+.modal--chart img{max-height:calc(92vh - 70px);object-fit:contain}
+@media(max-width:760px){.modal img{width:900px;max-width:none;max-height:none}}

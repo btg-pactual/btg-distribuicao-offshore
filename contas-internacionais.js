@@ -208,12 +208,12 @@ function renderFundCard(group, fund) {
     </article>`;
 }
 
-function renderFundBrowser(panel) {
+function renderFundBrowser(panel, groups = fundGroups) {
   if (!panel) return;
 
   panel.innerHTML = `
     <nav class="shop__list" role="tablist" aria-label="Temas de fundos de investimentos">
-      ${fundGroups.map((group,index)=>`<button class="side-sub${index===0?" is-active":""}" type="button" role="tab" data-fund-class="${index}" aria-selected="${index===0}" tabindex="${index===0?0:-1}">${group.name}</button>`).join("")}
+      ${groups.map((group,index)=>`<button class="side-sub${index===0?" is-active":""}" type="button" role="tab" data-fund-class="${index}" aria-selected="${index===0}" tabindex="${index===0?0:-1}">${group.name}</button>`).join("")}
     </nav>
     <div class="shop__content" data-category-content></div>`;
 
@@ -221,7 +221,7 @@ function renderFundBrowser(panel) {
   const classTabs = Array.from(panel.querySelectorAll("[data-fund-class]"));
 
   function renderGroup(index) {
-    const group = fundGroups[index];
+    const group = groups[index];
     content.innerHTML = `<h2 class="shop__title">${group.name}</h2><div class="info-note" role="note">Confira na plataforma as taxas atualizadas.</div><div class="grid grid--cards">${
       group.products.map((fund)=>renderFundCard(group, fund)).join("")
     }</div>`;
@@ -237,8 +237,39 @@ function renderFundBrowser(panel) {
   renderGroup(0);
 }
 
+const usFundGroupOrder = [
+  "Ações - EUA Blend",
+  "Multi Ativos",
+  "Renda Fixa - Flexível",
+  "Ações - Global",
+  "Renda Fixa - High Yield",
+  "Money Market",
+  "Ações - Setores",
+  "Renda Fixa - Grau de Investimento",
+  "Ações - EUA Valor",
+  "Alternativos Líquidos - Long Short Equity",
+  "Renda Fixa - Curta Duração",
+  "Ações - Japão",
+  "Renda Fixa - Mercados Emergentes",
+  "Ações - Europa",
+  "REITs",
+  "Renda Fixa - Agregado Global",
+  "Ações - EUA Crescimento",
+  "Ações - Mercados Emergentes",
+  "Alternativos Líquidos - Event Driven",
+  "Renda Fixa - Curta Duração Ligada à Inflação",
+  "Ações - Temáticos",
+  "Renda Fixa - Retorno Absoluto",
+  "Ações - EUA Small Cap",
+  "Alternativos Líquidos - Multiestrategia",
+  "Ações - EUA Blend 130/30",
+  "Alternativos Líquidos - EUA Baixa Volatilidade",
+  "Crédito Global (posição existente)"
+];
+const usFundGroups = usFundGroupOrder.map((name)=>fundGroups.find((group)=>group.name===name));
+
 renderFundBrowser(document.getElementById("fund-browser"));
-renderFundBrowser(document.getElementById("us-fund-browser"));
+renderFundBrowser(document.getElementById("us-fund-browser"), usFundGroups);
 
 const etfGroups = [
   {name:"Caixa e Curto Prazo", products:[

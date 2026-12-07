@@ -24,8 +24,7 @@ const faqTopics = [
       {question:"O que são AMCs?", answer:"AMCs (Actively Managed Certificates) são certificados de investimento geridos ativamente. No material apresentado, a solução oferece exposição de 100% à renda variável americana."},
       {question:"A conta BTG Europe oferece acesso a fundos de investimento?", answer:"Sim. A plataforma possui arquitetura aberta para investimentos em Mutual Funds."},
       {question:"É possível investir em Hedge Funds e Fundos Alternativos?", answer:"Essas categorias estão previstas na plataforma, sujeitas à análise."},
-      {question:"A plataforma oferece produtos estruturados?", answer:"Sim. O BTG Europe disponibiliza produtos e notas estruturadas."},
-      {question:"É possível operar derivativos pela conta BTG Europe?", answer:"O material apresenta derivativos como uma oferta prevista para o terceiro trimestre de 2025. A disponibilidade atual deve ser confirmada."}
+      {question:"A plataforma oferece produtos estruturados?", answer:"Sim. O BTG Europe disponibiliza produtos e notas estruturadas."}
     ]},
     {title:"Gestão Discricionária", questions:[
       {question:"A conta BTG Europe oferece gestão discricionária?", answer:"Sim. A plataforma disponibiliza soluções de investimento sob gestão discricionária, incluindo depósitos estruturados e fundos BTG Pactual SICAV."},

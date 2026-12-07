@@ -208,12 +208,12 @@ function renderFundCard(group, fund) {
     </article>`;
 }
 
-function renderFundBrowser(panel) {
+function renderFundBrowser(panel, groups = fundGroups) {
   if (!panel) return;
 
   panel.innerHTML = `
     <nav class="shop__list" role="tablist" aria-label="Temas de fundos de investimentos">
-      ${fundGroups.map((group,index)=>`<button class="side-sub${index===0?" is-active":""}" type="button" role="tab" data-fund-class="${index}" aria-selected="${index===0}" tabindex="${index===0?0:-1}">${group.name}</button>`).join("")}
+      ${groups.map((group,index)=>`<button class="side-sub${index===0?" is-active":""}" type="button" role="tab" data-fund-class="${index}" aria-selected="${index===0}" tabindex="${index===0?0:-1}">${group.name}</button>`).join("")}
     </nav>
     <div class="shop__content" data-category-content></div>`;
 
@@ -221,7 +221,7 @@ function renderFundBrowser(panel) {
   const classTabs = Array.from(panel.querySelectorAll("[data-fund-class]"));
 
   function renderGroup(index) {
-    const group = fundGroups[index];
+    const group = groups[index];
     content.innerHTML = `<h2 class="shop__title">${group.name}</h2><div class="info-note" role="note">Confira na plataforma as taxas atualizadas.</div><div class="grid grid--cards">${
       group.products.map((fund)=>renderFundCard(group, fund)).join("")
     }</div>`;
@@ -573,11 +573,66 @@ const europaEtfGroupOrder = [
   "EUA Small e Mid Cap"
 ];
 
+const caymanEtfGroupOrder = [
+  "Ações Globais (MSCI World, FTSE All-World)",
+  "EUA Large-Cap Blend (S&P 500)",
+  "Títulos do Tesouro EUA e Governo",
+  "Caixa e Curto Prazo",
+  "Tecnologia",
+  "Corporativo Grau de Investimento",
+  "EUA Crescimento",
+  "Títulos Globais",
+  "Europa e Desenvolvidos ex-EUA",
+  "High Yield",
+  "Mercados Emergentes",
+  "Títulos Protegidos da Inflação",
+  "Japão",
+  "EUA Valor",
+  "Títulos de Mercados Emergentes",
+  "Ásia, China e Índia",
+  "Saúde e Biotecnologia",
+  "Financeiro",
+  "EUA Small e Mid Cap"
+];
+
+const caymanFundGroupOrder = [
+  "Ações - Global",
+  "Renda Fixa - Grau de Investimento",
+  "Renda Fixa - Curta Duração",
+  "Money Market",
+  "Ações - EUA Blend",
+  "Renda Fixa - High Yield",
+  "Multi Ativos",
+  "Ações - EUA Crescimento",
+  "Renda Fixa - Flexível",
+  "Ações - Setores",
+  "Renda Fixa - Mercados Emergentes",
+  "Ações - Europa",
+  "Alternativos Líquidos - Long Short Equity",
+  "Renda Fixa - Agregado Global",
+  "Ações - Mercados Emergentes",
+  "Ações - EUA Valor",
+  "REITs",
+  "Ações - Temáticos",
+  "Renda Fixa - Curta Duração Ligada à Inflação",
+  "Ações - Japão",
+  "Renda Fixa - Retorno Absoluto",
+  "Ações - EUA Small Cap",
+  "Alternativos Líquidos - Multiestrategia",
+  "Alternativos Líquidos - Event Driven",
+  "Ações - EUA Blend 130/30",
+  "Alternativos Líquidos - EUA Baixa Volatilidade",
+  "Crédito Global (posição existente)"
+];
+
 const usEtfGroups = reorderPlatformEtfGroups(mergeUsEtfsWithReference(), usEtfGroupOrder, 1);
 const europaEtfGroups = reorderPlatformEtfGroups(etfGroups, europaEtfGroupOrder, 2);
+const caymanEtfGroups = reorderPlatformEtfGroups(mergeUsEtfsWithReference(), caymanEtfGroupOrder, 3);
 
 renderPlatformEtfs("us-panel-etfs", usEtfGroups, "Confira na plataforma as taxas atualizadas.");
 renderPlatformEtfs("europa-panel-etfs", europaEtfGroups, "Confira na plataforma as taxas atualizadas.");
+renderPlatformEtfs("cayman-panel-etfs", caymanEtfGroups, "Confira na plataforma as taxas atualizadas.");
+renderFundBrowser(document.getElementById("cayman-fund-browser"), reorderPlatformEtfGroups(fundGroups, caymanFundGroupOrder, 2));
 
 const contasFixedIncomeGroups = [
   {name:"Títulos Soberanos", products:[
@@ -728,10 +783,18 @@ function renderFixedIncomeCard(product, isSovereign, pieceLabel = "Peça", durat
     </article>`;
 }
 
-const fixedIncomePanel = document.getElementById("panel-renda-fixa") || document.getElementById("us-panel-renda-fixa");
+const caymanFixedIncomeGroups = [
+  usFixedIncomeGroups[0],
+  ...reorderPlatformEtfGroups(usFixedIncomeGroups.slice(1), ["Títulos Corporativos Emergentes", "Títulos Corporativos"], 3)
+];
+
+const fixedIncomePanel = document.getElementById("panel-renda-fixa") || document.getElementById("us-panel-renda-fixa") || document.getElementById("cayman-panel-renda-fixa");
 
 if (fixedIncomePanel) {
-  const fixedIncomeGroups = fixedIncomePanel.id === "us-panel-renda-fixa" ? usFixedIncomeGroups : contasFixedIncomeGroups;
+  const fixedIncomeGroups = {
+    "us-panel-renda-fixa": usFixedIncomeGroups,
+    "cayman-panel-renda-fixa": caymanFixedIncomeGroups
+  }[fixedIncomePanel.id] || contasFixedIncomeGroups;
   fixedIncomePanel.innerHTML = `
     <nav class="shop__list" role="tablist" aria-label="Classes de renda fixa internacional">
       ${fixedIncomeGroups.map((group,index)=>`<button class="side-sub${index===0?" is-active":""}" type="button" role="tab" data-fixed-income-class="${index}" aria-selected="${index===0}" tabindex="${index===0?0:-1}">${group.name}</button>`).join("")}

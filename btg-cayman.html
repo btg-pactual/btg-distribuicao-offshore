@@ -45,13 +45,16 @@
             <button class="side-pill" id="cayman-tab-etfs" type="button" role="tab" aria-selected="false" aria-controls="cayman-panel-etfs" tabindex="-1">ETFs UCITs</button>
           </div>
         </aside>
-        <aside class="shop__subs" aria-label="Categorias">
+        <aside class="shop__subs" aria-label="Categorias" hidden>
           <h2 class="shop__heading">Categorias</h2>
+          <div class="shop__subs-content"></div>
         </aside>
         <div class="shop__content">
-          <section id="cayman-panel-fundos" role="tabpanel" aria-labelledby="cayman-tab-fundos"><div class="empty-state"><p>Produtos serão adicionados aqui.</p></div></section>
-          <section id="cayman-panel-renda-fixa" role="tabpanel" aria-labelledby="cayman-tab-renda-fixa" hidden><div class="empty-state"><p>Produtos serão adicionados aqui.</p></div></section>
-          <section id="cayman-panel-etfs" role="tabpanel" aria-labelledby="cayman-tab-etfs" hidden><div class="empty-state"><p>Produtos serão adicionados aqui.</p></div></section>
+          <section id="cayman-panel-fundos" role="tabpanel" aria-labelledby="cayman-tab-fundos">
+            <div id="cayman-fund-browser"></div>
+          </section>
+          <section id="cayman-panel-renda-fixa" role="tabpanel" aria-labelledby="cayman-tab-renda-fixa" hidden></section>
+          <section id="cayman-panel-etfs" role="tabpanel" aria-labelledby="cayman-tab-etfs" hidden></section>
         </div>
     </section>
 </main>

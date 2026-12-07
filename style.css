@@ -350,8 +350,9 @@ a:hover { color: var(--azul-escuro); }
 
 /* Aviso de uso interno (rodapé da Visão Global) */
 .internal-note {
-  font-size: 12px; line-height: 1.6; font-weight: 500; letter-spacing: 0.3px;
-  text-transform: uppercase; color: var(--muted);
+  font-size: 12px; line-height: 1.6; font-weight: 700; letter-spacing: 0.3px;
+  text-transform: uppercase; color: #a8141b; text-align: center;
+  background: #f0eded; border: 1px solid #e3a5a8; padding: 16px 20px; margin: 32px 0 16px;
 }
 
 /* 9. EDUCACIONAL --------------------------------------------------------- */

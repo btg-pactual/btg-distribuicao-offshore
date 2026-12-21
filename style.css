@@ -584,3 +584,4 @@ button.chart__zoom{font-family:inherit;cursor:pointer;min-height:40px}
 .card--fund .stats { margin-top: 0; }
 .fund-info { display: flex; flex-direction: column; gap: 10px; margin: 0; padding-top: 14px; border-top: 1px solid var(--linha); }
 .fund-info .stat__value { font-weight: 500; line-height: 1.45; overflow-wrap: anywhere; }
+.fund-strategy { margin: 0; font-size: 12.5px; line-height: 1.5; color: var(--muted); }

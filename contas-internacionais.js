@@ -655,41 +655,41 @@ const contasFixedIncomeGroups = [
 ];
 
 const usSovereignGroup = {name:"Títulos Soberanos", products:[
-    ["United States of America","Governo (Soberano)","T","4.250%","15/01/2028","4.65%","1.21","Aa1 / - / AA+u","100","70.744 MM","EUA","US91282CMF58"],
-    ["United States of America","Governo (Soberano)","T","3.500%","15/12/2028","4.71%","2.05","Aa1 / - / AA+u","100","57.955 MM","EUA","US91282CPP04"],
-    ["United States of America","Governo (Soberano)","T","4.125%","30/11/2029","4.71%","2.87","Aa1 / - / AA+u","100","74.761 MM","EUA","US91282CMA61"],
-    ["United States of America","Governo (Soberano)","T","3.625%","31/10/2030","4.72%","3.65","Aa1 / - / AA+u","100","73.302 MM","EUA","US91282CPD73"],
-    ["United States of America","Governo (Soberano)","T","1.380%","15/11/2031","4.75%","4.77","Aa1 / - / AA+u","100","144.572 MM","EUA","US91282CDJ71"],
-    ["United States of America","Governo (Soberano)","T","3.750%","31/10/2032","4.79%","5.22","Aa1 / - / AA+u","100","46.526 MM","EUA","US91282CPF22"],
-    ["United States of America","Governo (Soberano)","T","4.250%","30/06/2033","4.81%","5.68","Aa1 / - / AA+u","100","50.587 MM","EUA","US91282CQW46"],
-    ["United States of America","Governo (Soberano)","T","4.375%","15/05/2036","4.92%","7.53","Aa1 / - / AA+u","100","134.018 MM","EUA","US91282CQQ77"]
+    ["United States of America","Governo (Soberano)","T","4.625%","31/10/2028","4.38%","1.78","Aa1 / - / AA+u","","76.667 MM","EUA","US91282CRU70"],
+    ["United States of America","Governo (Soberano)","T","4.125%","30/11/2029","4.45%","2.76","Aa1 / - / AA+u","","74.761 MM","EUA","US91282CMA61"],
+    ["United States of America","Governo (Soberano)","T","3.875%","30/04/2030","4.47%","3.12","Aa1 / - / AA+u","","74.794 MM","EUA","US91282CMZ13"],
+    ["United States of America","Governo (Soberano)","T","1.380%","15/11/2031","4.51%","4.65","Aa1 / - / AA+u","","144.572 MM","EUA","US91282CDJ71"],
+    ["United States of America","Governo (Soberano)","T","3.750%","31/10/2032","4.57%","5.17","Aa1 / - / AA+u","","46.526 MM","EUA","US91282CPF22"],
+    ["United States of America","Governo (Soberano)","T","4.250%","30/06/2033","4.55%","5.53","Aa1 / - / AA+u","","50.587 MM","EUA","US91282CQW46"],
+    ["United States of America","Governo (Soberano)","T","4.375%","15/05/2034","4.61%","6.23","Aa1 / - / AA+u","","131.106 MM","EUA","US91282CKQ32"],
+    ["United States of America","Governo (Soberano)","T","4.375%","15/05/2036","4.71%","7.57","Aa1 / - / AA+u","","134.018 MM","EUA","US91282CQQ77"]
   ]};
 
 const usFixedIncomeGroups = [
   usSovereignGroup,
   {name:"Títulos Corporativos", products:[
-    ["Costco Wholesale Corp","Retail","COST","1.600%","20/04/2030","89.37","4.92%","3.33","Aa3 / AA / AA","Sr Unsecured","EUA","2.000","1.750 MM","US22160KAP03"],
-    ["Walt Disney Co/The","Media","DIS","2.650%","13/01/2031","90.45","5.17%","3.91","A2 / A / WD","Sr Unsecured","EUA","2.000","2.500 MM","US254687FX90"],
-    ["Coca-Cola Co/The","Beverages","KO","1.375%","15/03/2031","85.53","4.99%","4.19","A1 / A+ / WD","Sr Unsecured","EUA","2.000","1.300 MM","US191216DE73"],
-    ["HCA Healthcare Inc","Healthcare-Services","HCA","5.450%","01/04/2031","99.48","5.54%","3.92","Baa2 / BBB / -","Sr Unsecured","EUA","2.000","1.750 MM","US404119CT49"],
-    ["Berkshire Hathaway Inc","Insurance","BRK","2.875%","15/03/2032","89.47","4.92%","4.90","Aa2 / AA / A+u","Sr Unsecured","EUA","2.000","1.000 MM","US084664DA63"],
-    ["Bank of America Corp","Banks","BAC","4.695%","23/04/2032","96.38","5.49%","3.93","A1 / A- / AA-","Sr Unsecured","EUA","2.000","3.250 MM","US06051GNA30"],
-    ["Dell Technologies Inc","Computers","DELL","4.750%","06/10/2032","95.18","5.83%","5.11","Baa2 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.250 MM","US24703DBT72"],
-    ["Morgan Stanley","Banks","MS","6.342%","18/10/2033","102.50","5.69%","4.82","A1 / A- / A+","Sr Unsecured","EUA","1.000","3.000 MM","US61747YEY77"],
-    ["Eli Lilly & Co","Pharmaceuticals","LLY","4.650%","20/05/2033","95.57","5.25%","5.49","Aa3 / AA- / -","Sr Unsecured","EUA","2.000","1.250 MM","US532457DM76"],
-    ["Alphabet Inc","Internet","GOOGL","5.200%","15/08/2033","97.71","5.50%","5.62","Aa2 / AA+ / -","Sr Unsecured","EUA","2.000","2.500 MM","US02079KCR68"],
-    ["Goldman Sachs Group","Banks","GS","5.094%","20/04/2034","95.18","5.79%","5.31","A2 / BBB+ / A","Sr Unsecured","EUA","1.000","3.000 MM","US38141GF251"],
-    ["T-Mobile US Inc","Telecommunications","TMUS","5.300%","15/05/2035","94.74","5.92%","6.60","Baa1 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.000 MM","US87264ADT97"],
-    ["Amazon.com Inc","Internet","AMZN","4.875%","13/03/2036","92.15","5.77%","7.32","A1 / AA / AA-","Sr Unsecured","EUA","2.000","1.748 MM","US023135DF00"],
-    ["NVIDIA Corp","Semiconductors","NVDA","4.950%","15/06/2036","92.77","5.87%","7.37","Aa1 / AA / -","Sr Unsecured","EUA","2.000","4.000 MM","US67066GAT13"]
+    ["Crowdstrike Holdings Inc","Segurança de Dados","CRWD","3.000%","15/02/2029","94.43","5.74%","2.05","Baa2 / BBB- / -","Sr Unsecured","EUA","2.000","750 MM","US22788CAA36"],
+    ["HCA Healthcare Inc","Serviços de Saúde","HCA","5.450%","01/04/2031","99.32","5.63%","3.76","Baa2 / BBB / -","Sr Unsecured","EUA","2.000","1.750 MM","US404119CT49"],
+    ["Dell Technologies Inc","Computadores","DELL","4.750%","06/10/2032","94.50","5.88%","4.95","Baa2 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.250 MM","US24703DBT72"],
+    ["Anglo American PLC","Mineração","AALLN","5.500%","02/05/2033","98.05","5.87%","5.28","Baa2 / BBB / BBB+","Sr Unsecured","GB","200.000","900 MM","USG0446NAY07"],
+    ["Glencore International AG","Mineração","GLENLN","6.500%","06/10/2033","102.57","6.02%","5.26","A3 / BBB+ / -","Sr Unsecured","EUA","2.000","1.000 MM","USU37818BL19"],
+    ["Morgan Stanley","Bancos","MS","6.342%","18/10/2033","102.56","5.82%","4.82","A1 / A- / A+","Sr Unsecured","EUA","1.000","3.000 MM","US61747YEY77"],
+    ["Meta Platforms Inc","Internet","META","6.250%","15/11/2033","101.13","6.04%","5.43","Aa3 / AA- / -","Sr Unsecured","EUA","2.000","3.250 MM","US30303MAN20"],
+    ["United Rentals Inc","Serviços Comerciais","URI","5.375%","15/11/2033","95.61","6.16%","5.66","Baa3 / BBB- / -","Sr Unsecured","EUA","2.000","1.500 MM","USU91139AL68"],
+    ["Hasbro Inc","Brinquedos / Jogos / Hobbies","HAS","6.050%","14/05/2034","100.62","5.94%","5.74","Baa2 / BBB / WD","Sr Unsecured","EUA","2.000","500 MM","US418056BA46"],
+    ["UBS Group AG","Bancos","UBS","6.301%","22/09/2034","101.90","5.96%","5.41","A2 / A- / A+","Sr Unsecured","CH","200.000","1.750 MM","USH42097EQ69"],
+    ["Vulcan Materials Co","Materiais de Construção","VMC","5.350%","01/12/2034","97.36","5.77%","6.38","Baa2 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","750 MM","US929160BC27"],
+    ["Expedia Group Inc","Internet","EXPE","5.400%","15/02/2035","94.27","6.31%","6.35","Baa2 / BBB / BBB","Sr Unsecured","EUA","2.000","1.000 MM","US30212PBL85"],
+    ["T-Mobile US Inc","Telecomunicações","TMUS","5.300%","15/05/2035","95.44","6.00%","6.64","Baa1 / BBB+ / BBB+","Sr Unsecured","EUA","2.000","1.000 MM","US87264ADT97"],
+    ["International Business Machines","Serviços de TI","IBM","4.950%","03/02/2036","93.01","5.95%","7.05","A3 / A- / A-","Sr Unsecured","EUA","100.000","1.000 MM","US459200LT67"]
   ]},
   {name:"Títulos Corporativos Emergentes", products:[
-    ["PRIO SA/Brazil","Oil & Gas","PRIOBZ","6.750%","15/10/2030","98.21","7.28%","3.37","Ba2 / - / BB+","Sr Unsecured","LU","200.000","700 MM","USL7S62BAA03"],
-    ["LD Celulose SA","Pulp & Paper","LNZAV","7.950%","26/01/2032","102.85","6.11%","3.47","Ba3 / - / BB","Secured / 1st lien","AT","200.000","650 MM","USA4S42PAA32"],
-    ["FS Industria De Biocomb","Alternate Energy","FSBIOE","8.625%","25/06/2033","92.80","10.14%","4.71","B1 / - / B+","Sr Unsecured","LU","200.000","500 MM","USL40756AG06"],
-    ["Minerva SA/Brazil","Food","BEEFBZ","8.875%","13/09/2033","92.95","11.70%","4.87","- / BB / BB","Sr Unsecured","LU","200.000","1.000 MM","USL6401PAM51"],
-    ["Grupo Nutresa SA","Food","NUTRES","9.000%","12/05/2035","106.06","7.99%","5.60","Baa3 / - / BB+","Sr Unsecured","CO","200.000","1.500 MM","USP4R21KAB22"],
-    ["BBVA Mexico SA","Banks","BBVASM","8.125%","08/01/2039","103.25","7.53%","5.26","Baa3 / - / BB+","Subordinated","US","200.000","900 MM","USP1S81BAB48"]
+    ["PRIO SA/Brazil","Petróleo e Gás","PRIOBZ","6.750%","15/10/2030","97.03","7.65%","3.29","Ba2 / - / BB+","Sr Unsecured","LU","200.000","700 MM","USL7S62BAA03"],
+    ["LD Celulose SA","Papel e Celulose","LNZAV","7.950%","26/01/2032","102.47","7.24%","3.39","Ba3 / - / BB","Secured / 1st lien","AT","200.000","650 MM","USA4S42PAA32"],
+    ["FS Industria De Biocomb","Fontes Alternativas de Energia","FSBIOE","8.625%","25/06/2033","92.54","10.21%","4.63","B1 / - / B+","Sr Unsecured","LU","200.000","484 MM","USL40756AG06"],
+    ["Minerva SA/Brazil","Alimentos","BEEFBZ","8.875%","13/09/2033","86.45","11.84%","4.70","- / BB / BB","Sr Unsecured","LU","200.000","1.000 MM","USL6401PAM51"],
+    ["Grupo Nutresa SA","Alimentos","NUTRES","9.000%","12/05/2035","103.60","8.38%","5.72","Baa3 / - / BB+","Sr Unsecured","CO","200.000","1.500 MM","USP4R21KAB22"],
+    ["BBVA Mexico SA","Bancos","BBVASM","8.125%","08/01/2039","101.33","7.88%","5.15","Baa3 / - / BB","Subordinated","US","200.000","900 MM","USP1S81BAB48"]
   ]}
 ];
 
@@ -738,7 +738,6 @@ function renderFixedIncomeCard(product, isSovereign, pieceLabel = "Peça", durat
         <div class="stat"><span class="stat__label">${durationLabel}</span><span class="stat__value">${formattedDuration}</span></div>
         <div class="stat"><span class="stat__label">Rating</span><span class="stat__value">${rating}</span></div>
         <div class="stat"><span class="stat__label">Tipo</span><span class="stat__value">Soberano</span></div>
-        ${price ? `<div class="stat"><span class="stat__label">Preço</span><span class="stat__value">${formattedPrice}</span></div>` : ""}
         <div class="stat"><span class="stat__label">Emissão</span><span class="stat__value">${product[9]}</span></div>
         <div class="stat"><span class="stat__label">País</span><span class="stat__value">${product[10]}</span></div>`
     : `

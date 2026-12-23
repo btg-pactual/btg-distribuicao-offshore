@@ -483,26 +483,14 @@ const etfGroups = [
   ]}
 ];
 
-const europaEurHEtfs = {
-  "Caixa e Curto Prazo":[["iShares $ Treasury Bond 1-3yr UCITS ETF EUR Hedged","IBTE","IE00BDFK1573","-","-"]],
-  "Títulos do Tesouro EUA e Governo":[["Vanguard USD Treasury Bond UCITS ETF EUR Hedged","VDTE","IE00BMX0B631","-","-"]],
-  "Títulos Globais":[["iShares Core Global Aggregate Bond UCITS ETF EUR Hedged","AGGH","IE00BDBRDM35","-","-"]],
-  "Títulos Protegidos da Inflação":[["iShares $ TIPS 0-5 UCITS ETF EUR Hedged","CBUL","IE000WIQIPT2","-","-"]],
-  "Corporativo Grau de Investimento":[
-    ["iShares $ Short Duration Corp Bond UCITS ETF EUR Hedged","CEBU","IE000AWT6D61","-","-"],
-    ["iShares $ Corp Bond UCITS ETF EUR Hedged","LQEE","IE00BF3N6Y61","-","-"]
-  ],
-  "High Yield":[["iShares $ High Yield Corp Bond UCITS ETF EUR Hedged","IHYE","IE00BF3N7102","-","-"]],
-  "Títulos de Mercados Emergentes":[["iShares J.P. Morgan $ EM Bond UCITS ETF EUR Hedged","3SUD","IE00BJ5JPH63","-","-"]],
-  "EUA Large-Cap Blend (S&P 500)":[["iShares S&P 500 EUR Hedged ETF Acc","IUSE","IE00B3ZW0K18","-","-"]],
-  "EUA Crescimento":[["iShares NASDAQ 100 UCITS ETF EUR Hedged","NQSE","IE00BYVQ9F29","-","-"]],
-  "Ações Globais (MSCI World, FTSE All-World)":[["UBS MSCI ACWI SF ETF hEUR Acc","ACWIE","IE00BYM11K57","-","-"]],
-  "Europa e Desenvolvidos ex-EUA":[["iShares Core MSCI Europe UCITS ETF EUR Hedged","CEBZ","IE000MAO75G5","-","-"]],
-  "Japão":[["iShares Core MSCI Japan IMI UCITS ETF EUR Hedged","SJPE","IE00BKT6FV49","-","-"]]
+const europaEuroEtfs = {
+  "EUA Large-Cap Blend (S&P 500)":[["iShares S&P 500 EUR Hedged ETF Acc","IUSE","IE00B3ZW0K18","0.20%","5.2%"]],
+  "EUA Crescimento":[["iShares NASDAQ 100 ETF EUR Hdg Acc","NQSE","IE00BYVQ9F29","0.33%","4.5%"]],
+  "Europa e Desenvolvidos ex-EUA":[["iShares Core MSCI Europe UCITS ETF EUR Acc","CEBZ","IE000MAO75G5","0.12%","14.2%"]]
 };
 
-function withEurHEtfs(groups) {
-  return groups.map((group)=>({...group,products:[...group.products,...(europaEurHEtfs[group.name] || [])]}));
+function withEuroEtfs(groups) {
+  return groups.map((group)=>({...group,products:[...group.products,...(europaEuroEtfs[group.name] || [])]}));
 }
 
 function renderEtfCard(group, product) {
@@ -656,7 +644,7 @@ const europaEtfGroupOrder = [
 ];
 
 const usEtfGroups = reorderPlatformEtfGroups(mergeUsEtfsWithReference(), usEtfGroupOrder, 1);
-const europaEtfGroups = reorderPlatformEtfGroups(withEurHEtfs(etfGroups), europaEtfGroupOrder, 2);
+const europaEtfGroups = reorderPlatformEtfGroups(withEuroEtfs(etfGroups), europaEtfGroupOrder, 2);
 
 renderPlatformEtfs("us-panel-etfs", usEtfGroups, "Confira na plataforma as taxas atualizadas.");
 renderPlatformEtfs("europa-panel-etfs", europaEtfGroups, "Confira na plataforma as taxas atualizadas.");

@@ -20,7 +20,9 @@
     "Ásia, China e Índia",
     "Saúde e Biotecnologia",
     "Financeiro",
-    "EUA Small e Mid Cap"
+    "EUA Small e Mid Cap",
+    "Temáticos",
+    "Commodities"
   ];
 
   const caymanFundGroupOrder = [

@@ -280,119 +280,230 @@ renderFundBrowser(document.getElementById("us-fund-browser"), usFundGroups);
 
 const etfGroups = [
   {name:"Caixa e Curto Prazo", products:[
-    ["iShares $ Treasury Bd 0-1yr ETF USD Acc","IB01","IE00BGSF1X88","0.07%","1.3%"],
-    ["Amundi Smart Overnight Ret USD H ETF Acc","SMTC","LU1248511575","0.07%","1.5%"],
-    ["iShares $ Treasury Bd 1-3yr ETF USD Acc","IBTA","IE00BYXPSP02","0.07%","0.4%"],
-    ["Vanguard US Trsry 0-1 Yr Bd ETF USD Acc","VDST","IE00BLRPPV00","0.05%","1.2%"],
-    ["iShares $ Treasury Bd 0-3 Mth ETF USD Acc","U03A","IE000SSFEUS3","0.07%","1.3%"]
+    ["iShares $ Treasury Bd 0-1yr ETF USD Acc","IB01","IE00BGSF1X88","0.07%","3.4%"],
+    ["iShares $ Treasury Bd 0-1yr ETF USD Dist","IBTU","IE00BGR7L912","0.07%","3.4%"],
+    ["iShares $ Ultrashort Bond ETF USD Acc","ERNA","IE00BGCSB447","0.09%","3.5%"],
+    ["iShares $ Ultrashort Bond ETF USD Dist","ERND","IE00BCRY6227","0.09%","3.5%"],
+    ["PIMCO USD Short Mat ETF","MINT","IE00B67B7N93","0.35%","3.8%"],
+    ["iShares $ Treasury Bd 1-3yr ETF USD Acc","IBTA","IE00BYXPSP02","0.07%","1.5%"],
+    ["iShares $ Treasury Bd 1-3y ETF USD Dist","IDBT","IE00B14X4S71","0.07%","1.5%"],
+    ["iShares $ Short Dur Corp Bd ETF USD Acc","SDIA","IE00BYXYYP94","0.20%","1.5%"],
+    ["iShares $ Short Dur Corp Bd ETF USD Dist","SDIG","IE00BCRY5Y77","0.20%","1.5%"],
+    ["UBS BBG US Liquid Corp 1-5 ETF USD dis","UC86","LU1048314949","0.16%","0.3%"],
+    ["Vanguard USD Corp 1-3yr Bd ETF USD Acc","VDCA","IE00BGYWSV06","0.09%","1.9%"],
+    ["Vanguard USD Corp 1-3yr Bd UCITS ETF","VDUC","IE00BDD48R20","0.09%","1.9%"],
+    ["iShares $ Corp Bd 0-3y ESG SRI ETF $ Dist","SUSU","IE00BZ048579","0.12%","2.3%"],
+    ["Amundi US Treasury 1-3Y ETF Dist","US13","LU1407887162","0.07%","-"]
   ]},
   {name:"Títulos do Tesouro EUA e Governo", products:[
-    ["iShares $ Treasury Bd 3-7y ETF USD Acc","CSBGU7","IE00B3VWN393","0.07%","-0.2%"],
-    ["iShares $ Treasury Bd 20+y ETF USD Acc","DTLA","IE00BFM6TC58","0.07%","-1.3%"],
-    ["iShares $ Treasury Bd 7-10y ETF USD Acc","CSBGU0","IE00B3VWN518","0.07%","-0.6%"],
-    ["iShares US Mortgage Backed Secs ETF $ Acc","IMBA","IE00BYXYYN70","0.28%","0.2%"],
-    ["Vanguard USD Trs Bd ETF USD Acc","VDTA","IE00BGYWFS63","0.05%","-0.3%"]
+    ["iShares $ Treasury Bd 20+y ETF USD Acc","DTLA","IE00BFM6TC58","0.07%","-3.5%"],
+    ["iShares $ Treasury Bd 3-7y ETF USD Acc","CBU7","IE00B3VWN393","0.07%","-0.7%"],
+    ["iShares $ Treasury Bd 7-10y ETF USD Acc","CBU0","IE00B3VWN518","0.07%","-1.8%"],
+    ["Xtrackers US Treasuries ETF 1D","XUTD","LU0429459356","0.06%","-0.6%"],
+    ["iShares US Mortgage Backed Secs ETF $ Acc","IMBA","IE00BYXYYN70","0.28%","-0.9%"],
+    ["Vanguard USD Trs Bd ETF USD Acc","VDTA","IE00BGYWFS63","0.07%","-0.7%"],
+    ["Invesco US Trs Bd 7-10 Yr ETF USD Dis","TREX","IE00BF2FN646","0.06%","-1.9%"],
+    ["Amundi US Treasury 7-10Y ETF Dist","US71","LU1407888053","0.07%","-2.1%"],
+    ["Invesco US Treasury Bond ETF USD Dis","TRES","IE00BF2GFH28","0.06%","-0.7%"]
   ]},
   {name:"Títulos Globais", products:[
-    ["iShares Core Global Aggt Bd ETF USD HAcc","AGGU","IE00BZ043R46","0.10%","0.0%"],
-    ["HSBC Global Aggregate Bond CH USD","HGAD","IE0007SZHO07","0.10%","0.1%"],
-    ["HSBC Global Government Bond ETF CH USD","HGVU","IE0006NCFSW9","0.19%","-0.1%"],
-    ["Vanguard Global Aggt Bd ETF USD H Acc","VAGU","IE00BG47KJ78","0.08%","-0.1%"],
-    ["iShares Global Govt Bond ETF USD Acc","IGLA","IE00BYZ28V50","0.20%","-1.1%"]
+    ["iShares Core Global Aggt Bd ETF USD Dist","AGGG","IE00B3F81409","0.10%","-2.2%"],
+    ["Vanguard Global Aggt Bd ETF USD H Acc","VAGU","IE00BG47KJ78","0.10%","0.1%"],
+    ["State Street SPDR Bloomberg Global Aggregate Bond ETF","GLAG","IE00B43QJJ40","0.10%","-2.2%"],
+    ["iShares Global Govt Bond ETF USD Acc","IGLA","IE00BYZ28V50","0.20%","-3.5%"]
   ]},
   {name:"Títulos Protegidos da Inflação", products:[
-    ["iShares $ TIPS ETF USD Acc","ITPS","IE00B1FZSC47","0.10%","1.4%"],
-    ["Amundi US TIPS Govt Infl-Lnkd Bd ETF Dist","TIPU","LU1452600270","0.05%","1.4%"],
-    ["iShares Global Infl Lnkd Gov Bd ETF $ Acc","IGIL","IE00B3B8PX14","0.20%","1.3%"]
+    ["iShares $ TIPS ETF USD Acc","IDTP","IE00B1FZSC47","0.10%","-1.2%"],
+    ["Amundi US TIPS ETF Dist","TIPU","LU1452600270","0.10%","-1.3%"],
+    ["iShares $ TIPS 0-5 ETF USD Dist","TIP5","IE00BDQYWQ65","0.10%","1.0%"]
   ]},
   {name:"Corporativo Grau de Investimento", products:[
-    ["iShares $ Short Dur Corp Bd ETF USD Acc","SDIA","IE00BYXYYP94","0.20%","0.7%"],
-    ["iShares US Aggregate Bond ETF USD Acc","IUAA","IE00BYXYYM63","0.25%","-0.2%"],
-    ["iShares $ Floating Rate Bd ETF USD Acc","FLOA","IE00BDFGJ627","0.10%","1.5%"]
+    ["iShares $ Corp Bond ETF USD Acc","LQDA","IE00BYXYYJ35","0.20%","-2.3%"],
+    ["iShares Global Corp Bond ETF USD Dist","CORP","IE00B7J7TB45","0.20%","-2.8%"],
+    ["iShares Global Corp Bond ETF USD Acc","CRPA","IE00BFM6TB42","0.20%","-2.8%"],
+    ["iShares $ Floating Rate Bd ETF USD Acc","FLOA","IE00BDFGJ627","0.10%","3.9%"],
+    ["iShares $ Floating Rate Bd ETF USD Dist","FLOT","IE00BZ048462","0.10%","3.9%"],
+    ["Vanguard USD Corp Bd ETF USD Acc","VDPA","IE00BGYWFK87","0.09%","-1.0%"],
+    ["Xtrackers USD Corporate Bond ETF 1D","XDGU","IE00BZ036H21","0.12%","-2.3%"]
   ]},
   {name:"High Yield", products:[
-    ["iShares $ High Yld Corp Bd ETF USD Acc","IHYA","IE00BYXYYL56","0.50%","0.8%"],
-    ["iShares Global HY Corp Bd ETF USD Acc","HYLA","IE00BYWZ0440","0.50%","0.7%"],
-    ["iShares $ Short Dur HY Corp Bd ETF $ Acc","SDHA","IE00BZ17CN18","0.45%","1.2%"]
+    ["iShares $ High Yld Corp Bd ETF USD Acc","IHYA","IE00BYXYYL56","0.50%","-0.4%"],
+    ["iShares Global HY Corp Bd ETF USD Dist","HYLD","IE00B74DQ490","0.50%","-2.8%"],
+    ["iShares Global HY Corp Bd ETF USD Acc","HYLA","IE00BYWZ0440","0.50%","-2.8%"],
+    ["Xtrackers USD HY Corp Bond ETF 1D","XUHY","IE00BDR5HM97","0.20%","-0.1%"],
+    ["Xtrackers USD HY Corp Bond ETF 1C","XUHA","IE00BDR5HN05","0.20%","-0.1%"],
+    ["iShares $ Short Dur HY Corp Bd ETF $ Dist","SDHY","IE00BCRY6003","0.45%","0.6%"]
   ]},
   {name:"Títulos de Mercados Emergentes", products:[
-    ["iShares JP Morgan $ EM Bd ETF USD Acc","JPEA","IE00BYXYYK40","0.45%","0.8%"],
-    ["iShares JPMorgan EM Lcl Govt Bd ETF $ Acc","EMGA","IE00BFZPF546","0.50%","0.6%"],
-    ["iShares JP Morgan Advcd $ EM Bd ETF $ Acc","EMSA","IE00BF553838","0.45%","0.7%"]
+    ["iShares JP Morgan $ EM Bd ETF USD Acc","JPEA","IE00BYXYYK40","0.45%","-2.0%"],
+    ["iShares JP Morgan Advcd $ EM Bd ETF $ Acc","EMSA","IE00BF553838","0.45%","-1.8%"],
+    ["iShares JP Morgan Advcd $ EM Bd ETF USD Dist","EMES","IE00BDDRDW15","0.45%","-1.8%"],
+    ["iShares JPMorgan $ EM Corp Bd ETF $ Acc","EMCA","IE00BFM6TD65","0.50%","-0.3%"],
+    ["iShares JPMorgan $ EM Corp Bd ETF $ Dist","EMCR","IE00B6TLBW47","0.50%","-0.3%"],
+    ["Vanguard USD EM Govt Bd ETF USD Acc","VDEA","IE00BGYWCB81","0.25%","-1.4%"],
+    ["Vanguard USD EM Govt Bd UCITS ETF","VDET","IE00BZ163L38","0.23%","-1.4%"],
+    ["JPM USD Emerging Mkts Sov Bd ETF USD Inc","JPMB","IE00BDFC6G93","0.39%","-1.3%"]
   ]},
   {name:"EUA Large-Cap Blend (S&P 500)", products:[
-    ["iShares Core S&P 500 ETF USD Acc","CSSPX","IE00B5BMR087","0.07%","9.1%"],
-    ["Vanguard S&P 500 ETF USD Acc","VUAA","IE00BFMXXD54","0.07%","9.1%"],
-    ["Invesco S&P 500 ETF","SPXS","IE00B3YCGJ38","0.05%","9.2%"],
-    ["iShares MSCI USA Scrn ETF USD Acc","SASU","IE00BFNM3G45","0.07%","8.5%"]
+    ["iShares Core S&P 500 ETF USD Acc","CSPX","IE00B5BMR087","0.07%","7.5%"],
+    ["Vanguard S&P 500 ETF USD Acc","VUAA","IE00BFMXXD54","0.07%","7.5%"],
+    ["Vanguard S&P 500 UCITS ETF","VUSD","IE00B3XXRP09","0.07%","7.5%"],
+    ["Invesco S&P 500 ETF","SPXS","IE00B3YCGJ38","0.05%","7.6%"],
+    ["Invesco S&P 500 ETF (Dist)","SPXD","IE00BYML9W36","0.05%","7.6%"],
+    ["iShares Core S&P 500 ETF USD Dist","IDUS","IE0031442068","0.07%","7.5%"],
+    ["iShares MSCI USA CTB Enh ESG ETF USD Dist","EEDS","IE00BHZPJ890","0.07%","6.4%"],
+    ["State Street SPDR S&P 500 ETF USD Dist Unhedged","SPY5","IE00B6YX5C33","0.03%","7.5%"],
+    ["Amundi Core S&P 500 Swap ETF Acc","SP5C","LU1135865084","0.06%","7.6%"],
+    ["Amundi Core S&P 500 Swap ETF USD Dist","LSPU","LU0496786657","0.06%","7.7%"],
+    ["Xtrackers S&P 500 Swap ETF 1C","XSPU","LU0490618542","0.15%","7.5%"],
+    ["Xtrackers MSCI USA ESG ETF 1C","XZMU","IE00BFMNPS42","0.15%","3.7%"],
+    ["Xtrackers MSCI USA ETF 1C","XD9U","IE00BJ0KDR00","0.07%","7.5%"],
+    ["iShares MSCI USA SRI ETF USD Acc","SUAS","IE00BYVJRR92","0.20%","12.0%"]
   ]},
   {name:"EUA Crescimento", products:[
-    ["iShares NASDAQ 100 ETF USD Acc","CSNDX","IE00B53SZB19","0.30%","16.4%"],
-    ["iShares Edge MSCI USA Momt Fac ETF $ Acc","IUMO","IE00BD1F4N50","0.20%","23.4%"],
-    ["JPM US Growth Act UC ETF USD Acc","JGRO","IE0005CH3U28","0.00%","5.0%"]
+    ["iShares NASDAQ 100 ETF USD Acc","CNDX","IE00B53SZB19","0.07%","6.8%"],
+    ["Invesco EQQQ NASDAQ-100 ETF","EQQU","IE0032077012","0.07%","6.8%"],
+    ["Amundi Core Nasdaq-100 Swap ETF Acc","NASD","LU1829221024","0.24%","6.9%"],
+    ["Amundi IS Nasdaq-100 Swap ETF USD Acc","ANXU","LU1681038326","0.07%","-"]
   ]},
   {name:"EUA Valor", products:[
-    ["iShares Edge MSCI USA Val Fac ETF $ Acc","IUVL","IE00BD1F4M44","0.20%","35.1%"],
-    ["iShares Dow Jones Indust Avg ETF USD Acc","CSINDU","IE00B53L4350","0.33%","3.7%"]
+    ["iShares Edge MSCI USA Val Fac ETF $ Acc","IUVL","IE00BD1F4M44","0.20%","37.4%"],
+    ["iShares Edge MSCI USA Qual Fac ETF $ Acc","IUQA","IE00BD1F4L37","0.20%","9.5%"]
   ]},
   {name:"EUA Small e Mid Cap", products:[
-    ["iShares MSCI USA Sm Cp CTB Enh ESG ETF USD Acc","CSUSS","IE00B3VWM098","0.43%","12.4%"],
-    ["iShares MSCI USA Md-Cp Eq Wgt UCITS ETF","IUSZ","IE00BD1F4K20","0.20%","4.9%"],
-    ["JPMorgan BtBldrs US Sml Cp Eq ETF USD Acc","BBSC","IE000JNKVS10","0.00%","13.0%"]
+    ["State Street SPDR Russell 2000 US Small Cap ETF","R2US","IE00BJ38QD84","0.30%","12.6%"],
+    ["State Street SPDR S&P 400 US Mid Cap ETF","SPY4","IE00B4YBJ215","0.30%","12.1%"],
+    ["iShares S&P SmallCap 600 ETF USD Dist","IDP6","IE00B2QWCY14","0.30%","15.8%"],
+    ["iShares MSCI USA Sm Cp CTB Enh ESG ETF USD Acc","CUSS","IE00B3VWM098","0.43%","15.8%"],
+    ["Xtrackers Russell 2000 ETF 1C","XRSU","IE00BJZ2DD79","0.30%","12.4%"]
   ]},
   {name:"Ações Globais (MSCI World, FTSE All-World)", products:[
-    ["iShares Core MSCI World ETF USD Acc","IWDA","IE00B4L5Y983","0.20%","8.4%"],
-    ["Vanguard FTSE All-World ETF USD Acc","VWRA","IE00BK5BQT80","0.19%","9.9%"],
-    ["iShares MSCI ACWI ETF USD Acc","ISAC","IE00B6R52259","0.20%","9.9%"],
-    ["Vanguard FTSE AllWld HiDivYld ETF USD Acc","VHYA","IE00BK5BR626","0.29%","9.8%"],
-    ["Vanguard FTSE Dev World ETF USD Acc","VHVE","IE00BK5BQV03","0.12%","9.9%"]
+    ["iShares Core MSCI World ETF USD Acc","IWDA","IE00B4L5Y983","0.20%","7.5%"],
+    ["Vanguard FTSE All-World UCITS ETF","VWRD","IE00B3RBWM25","0.22%","7.5%"],
+    ["Xtrackers MSCI World ETF 1C","XDWD","IE00BJ0KDQ92","0.12%","7.5%"],
+    ["Xtrackers MSCI World ETF 1D","XDWL","IE00BK1PV551","0.12%","7.5%"],
+    ["iShares MSCI ACWI ETF USD Acc","ISAC","IE00B6R52259","0.20%","7.7%"],
+    ["iShares MSCI World SRI ETF USD Dist","SUWS","IE00BDZZTM54","0.20%","8.5%"],
+    ["HSBC MSCI World ETF","HMWDI","IE00B4X9L533","0.15%","7.5%"],
+    ["iShares MSCI World ETF USD Dist","IDWR","IE00B0M62Q58","0.50%","7.1%"],
+    ["Xtrackers MSCI World ESG ETF 1C","XZW0","IE00BZ02LR44","0.20%","3.3%"],
+    ["Xtrackers MSCI World Swap ETF 1C","XMWD","LU0274208692","0.45%","7.3%"],
+    ["UBS MSCI World Socially Responsible ETF USD Dist","WSRUUz","LU0629459743","0.22%","7.7%"],
+    ["iShares MSCI World Quality Dividend Advanced ETF USD Dist","QDVW","IE00BYYHSQ67","0.38%","16.2%"],
+    ["iShares MSCI World Quality Dividend Advanced ETF USD Acc","WQDA","IE00BKPSFC54","0.38%","16.2%"]
   ]},
   {name:"Europa e Desenvolvidos ex-EUA", products:[
-    ["Amundi Core Stoxx Eurp 600 ETF USD H Acc","MEUH","LU2873560564","0.04%","5.2%"],
-    ["iShares Core FTSE 100 ETF USD H Acc","ISFD","IE00BYZ28W67","0.20%","5.1%"],
-    ["Vanguard FTSE Japan ETF USD H Acc","VJPU","IE00BFMXZJ56","0.15%","17.8%"],
-    ["iShares MSCI Canada ETF USD Acc","CCAU","IE00B52SF786","0.48%","7.0%"],
-    ["iShares MSCI Australia ETF USD Acc","IAUS","IE00B5377D42","0.50%","10.8%"]
+    ["iShares Core MSCI Europe UCITS ETF EUR Dist","ISEU","IE00B1YZSC51","0.10%","5.4%"],
+    ["Xtrackers MSCI Europe ETF 1C","XMED","LU0274209237","0.12%","5.5%"],
+    ["Amundi IS Core MSCI Europe ETF DR","CEU2","LU1437015735","0.15%","5.5%"],
+    ["Vanguard FTSE Developed Europe UCITS ETF","VEUD","IE00B945VV12","0.10%","5.3%"],
+    ["Vanguard FTSE Developed Europe ETF EUR Acc","VWCG","IE00BK5BQX27","0.10%","5.3%"],
+    ["Amundi MSCI Europe SRI Climate Paris Aligned ETF DR D","ESDU","LU2059756598","0.18%","2.6%"],
+    ["Amundi MSCI Europe SRI Climate Paris Aligned ETF DR C","ESRU","LU1861137484","0.18%","2.6%"],
+    ["JPM Europe Rsrch Enh Eq Act ETF EUR Acc","JERA","IE00BF4G7183","0.25%","5.9%"]
   ]},
   {name:"Japão", products:[
-    ["iShares Core MSCI Japan IMI ETF USD Acc","IJPA","IE00B4L5YX21","0.12%","15.4%"],
-    ["Vanguard FTSE Japan ETF USD Acc","VJPA","IE00BFMXYX26","0.10%","15.8%"],
-    ["iShares MSCI Japan Scrn ETF USD Acc","SAJP","IE00BFNM3L97","0.15%","15.3%"],
-    ["iShares MSCI Japan ETF USD Acc","CJPU","IE00B53QDK08","0.12%","15.4%"],
-    ["JPM Japan Rsrch Enh Eq Act ETF USD Acc","JREJ","IE00BP2NF958","0.00%","15.6%"]
+    ["iShares Core MSCI Japan IMI ETF USD Acc","IJPA","IE00B4L5YX21","0.12%","13.2%"],
+    ["Amundi Core MSCI Japan UCITS ETF Acc","LCJD","LU1781541252","0.12%","12.6%"],
+    ["Vanguard FTSE Japan ETF USD Acc","VJPA","IE00BFMXYX26","0.15%","12.8%"],
+    ["Vanguard FTSE Japan ETF $ Dist","VJPU","IE00B95PGT31","0.15%","12.8%"],
+    ["UBS Core MSCI Japan UCITS ETF JPY Dist","UC65","LU0136240974","0.19%","13.3%"],
+    ["Xtrackers MSCI Japan ETF 1C","XMJD","LU0274209740","0.12%","13.4%"],
+    ["iShares MSCI Japan Scrn ETF USD Acc","SAJP","IE00BFNM3L97","0.15%","14.5%"],
+    ["iShares MSCI Japan Scrn ETF USD Dist","SDJP","IE00BFNM3M05","0.15%","14.5%"],
+    ["Xtrackers MSCI Japan ESG ETF 1C","XZMJ","IE00BG36TC12","0.20%","12.5%"],
+    ["iShares MSCI Japan CTB Enh ESG ETF USD Dist","EEJD","IE00BHZPJ346","0.15%","14.0%"]
   ]},
   {name:"Mercados Emergentes", products:[
-    ["iShares Core MSCI EM IMI ETF USD Acc","EIMI","IE00BKM4GZ66","0.18%","21.1%"],
-    ["Amundi Core MSCI Emerg Mkts Swp ETF Acc","LEMA LN","LU2573967036","0.07%","22.2%"],
-    ["iShares MSCI EM ETF USD Acc","IEMA","IE00B4L5YC18","0.18%","22.0%"],
-    ["iShares MSCI EM IMI Scrn ETF USD Acc","SAEM","IE00BFNM3P36","0.18%","21.6%"],
-    ["Vanguard FTSE Emerg Markets ETF USD Acc","VFEA","IE00BK5BR733","0.17%","10.2%"]
+    ["iShares Core MSCI EM IMI ETF USD Acc","EIMI","IE00BKM4GZ66","0.18%","7.7%"],
+    ["iShares Core MSCI EM IMI ETF USD Dist","EIMU","IE00BD45KH83","0.18%","7.7%"],
+    ["Amundi IS Core MSCI Emerg Mkts ETF Acc","AEME","LU1437017350","0.18%","-11.0%"],
+    ["Xtrackers MSCI Emerging Markets ETF 1C","XMME","IE00BTJRMP35","0.18%","8.8%"],
+    ["iShares MSCI EM ETF USD Dist","IDEM","IE00B0M63177","0.18%","8.8%"],
+    ["UBS Core MSCI EM ETF USD Dist","UB30","LU0480132876","0.22%","8.9%"],
+    ["iShares MSCI EM SRI ETF USD Acc","SUSM","IE00BYVJRP78","0.25%","5.2%"],
+    ["Amundi IS MSCI Emerg Mkts Swp ETF USD Acc","AUEM","LU1681045453","0.20%","-"],
+    ["iShares MSCI EM IMI Scrn ETF USD Acc","SAEM","IE00BFNM3P36","0.24%","8.6%"],
+    ["iShares MSCI EM IMI Scrn ETF USD Dist","SEDM","IE00BFNM3N12","0.18%","8.6%"],
+    ["iShares MSCI EM ETF USD Acc","IEMA","IE00B4L5YC18","0.18%","8.8%"],
+    ["Vanguard FTSE Emerg Markets ETF USD Acc","VFEA","IE00BK5BR733","0.22%","1.7%"]
   ]},
   {name:"Ásia, China e Índia", products:[
-    ["iShares MSCI EM Asia ETF USD Acc","CSEMAS","IE00B5L8K969","0.20%","25.0%"],
-    ["iShares MSCI India ETF USD Acc","NDIA","IE00BZCQB185","0.65%","-13.1%"],
-    ["iShares Core MSCI Pac ex-Jpn ETF USD Acc","CSPXJ","IE00B52MJY50","0.20%","10.4%"],
-    ["iShares MSCI China A ETF USD Acc","CNYA","IE00BQT3WG13","0.40%","12.0%"],
-    ["Amundi MSCI China ETF Acc","LCCN","LU1841731745","0.19%","-2.6%"]
+    ["iShares MSCI EM Asia ETF USD Acc","CSEMAz","IE00B5L8K969","0.20%","10.3%"],
+    ["Amundi IS MSCI Em Asia ETF-C USD","AASU","LU1681044563","0.20%","-"],
+    ["State Street SPDR MSCI EM Asia ETF","EMAD","IE00B466KX20","0.55%","9.9%"],
+    ["iShares MSCI AC Far East ex-Japan ETF $ Dist","IDFF","IE00B0M63730","0.74%","12.0%"],
+    ["HSBC MSCI China ETF","HMCD","IE00B44T3H88","0.30%","-22.1%"],
+    ["iShares China Large Cap ETF USD Dist","FXCz","IE00B02KXK85","0.74%","-18.5%"]
   ]},
   {name:"Tecnologia", products:[
-    ["iShares S&P 500 Info Tech Sect ETF $ Acc","IUIT","IE00B3WJKG14","0.15%","17.0%"],
-    ["iShares Automation & Robotics ETF USD Acc","RBOT","IE00BYZK4552","0.40%","24.3%"],
-    ["Amundi MSCI World Info Tech ETF USD Acc","TNOW","LU0533033741","0.20%","16.5%"],
-    ["Invesco Technology S&P US Sel Sec ETF","XLKS","IE00B3VSSL01","0.14%","16.8%"],
-    ["iShares Digital Security ETF USD Acc","LOCK","IE00BG0J4C88","0.40%","9.9%"]
+    ["iShares Automation & Robotics ETF USD Dist","RBOD","IE00BYWZ0333","0.40%","15.3%"],
+    ["Xtrackers MSCI World IT ETF 1C","XDWT","IE00BM67HT60","0.25%","6.5%"],
+    ["L&G Cyber Security ETF","USPY","IE00BYPLS672","0.69%","84.2%"],
+    ["Amundi MSCI World Info Tech ETF USD Acc","TNOW","LU0533033741","0.32%","6.2%"],
+    ["Xtrackers MSCI USA Info Tech ETF 1D","XUTC","IE00BGQYRS42","0.12%","6.2%"],
+    ["iShares Digital Security ETF USD Acc","LOCK","IE00BG0J4C88","0.40%","39.7%"],
+    ["L&G ROBO Global Robotics and Automation ETF","ROBO","IE00BMW3QX54","0.95%","0.1%"],
+    ["State Street SPDR S&P US Technology Select Sector ETF","SXLK","IE00BWBXM948","0.15%","5.6%"],
+    ["iShares Digitalisation ETF USD Acc","DGTL","IE00BYZK4883","0.40%","10.3%"]
   ]},
   {name:"Financeiro", products:[
-    ["iShares S&P 500 Financials Sect ETF $ Acc","IUFS","IE00B4JNQZ49","0.15%","-6.5%"]
+    ["iShares S&P 500 Financials Sect ETF $ Acc","IUFS","IE00B4JNQZ49","0.15%","4.1%"],
+    ["Xtrackers MSCI USA Financials ETF 1D","XUFN","IE00BCHWNT26","0.12%","3.0%"],
+    ["Xtrackers MSCI USA Financials ETF 1C","XUFI/X","IE000X5MRP46","0.12%","3.0%"],
+    ["Amundi MSCI World Financials ETF USD Acc","FINW","LU0533033071","0.30%","6.2%"],
+    ["Xtrackers MSCI World Financials ETF 1C","XDWF","IE00BM67HL84","0.25%","6.2%"]
   ]},
   {name:"Saúde e Biotecnologia", products:[
-    ["iShares S&P 500 Health Care Sect ETF $ Acc","IUHC","IE00B43HR379","0.15%","-4.9%"],
-    ["iShares Healthcare Innov ETF USD Acc","HEAL","IE00BYZK4776","0.40%","-3.7%"],
-    ["iShares Nasdaq US Biotech ETF USD Acc","BTEC","IE00BYXG2H39","0.35%","5.7%"],
-    ["Amundi MSCI World HealthCare ETF USD Acc","HLTW","LU0533033311","0.20%","-4.7%"],
-    ["iShares Ageing Population ETF USD Acc","AGED","IE00BYZK4669","0.40%","2.9%"]
+    ["Xtrackers MSCI World Health Care ETF 1C","XDWH","IE00BM67HK77","0.25%","16.6%"],
+    ["iShares S&P 500 Health Care Sect ETF $ Acc","IUHC","IE00B43HR379","0.15%","20.9%"],
+    ["iShares Healthcare Innov ETF USD Acc","HEAL","IE00BYZK4776","0.56%","28.4%"],
+    ["Amundi MSCI World HealthCare ETF USD Acc","HLTW","LU0533033311","0.32%","16.5%"],
+    ["Xtrackers MSCI USA Health Care ETF 1D","XUHC","IE00BCHWNW54","0.12%","19.1%"]
+  ]},
+  {name:"Temáticos", products:[
+    ["VanEck Space Innovators ETF A USD Acc","JEDI","IE000YU9K6K2","0.69%","2.0%"],
+    ["VanEck Semiconductor ETF","SMH","IE00BMC38736","0.35%","34.5%"],
+    ["iShares Automation & Robotics ETF USD Acc","RBOT","IE00BYZK4552","0.40%","15.4%"],
+    ["WisdomTree Strategic Metals & Rare Earths Miners ETF USD Acc","RARE","IE000KHX9DX6","0.50%","-21.8%"],
+    ["WisdomTree Artificial Intelligence ETF USD Acc","WTAI","IE00BDVPNG13","0.45%","15.6%"],
+    ["iShares Global Aerospace & Defence ETF USD Acc","DFND","IE000U9ODG19","0.35%","0.6%"],
+    ["iShares Essential Metals Producers ETF $ Acc","METL","IE000ROSD5J6","0.99%","-14.0%"],
+    ["First Trust Nasdaq Clean Edge Smart Grid Infrastructure ETF A","GRDU","IE000J80JTL1","0.63%","5.3%"],
+    ["Xtrackers AI & Big Data ETF 1C","XAID","IE00BGV5VN51","0.35%","20.1%"],
+    ["WisdomTree Europe Defence ETF EUR Acc","EUDF","IE0002Y8CX98","0.40%","0.8%"]
+  ]},
+  {name:"Commodities", products:[
+    ["Amundi Bloomberg Equal Weight Commodity ex-Agriculture ETF","COMO","LU1829218749","0.30%","-10.4%"],
+    ["Invesco Bloomberg Commodity ETF","CMOD","IE00BD6FTQ80","0.19%","21.0%"],
+    ["iShares Bloomberg Enhanced Roll Yield Commodity Swap ETF","ROLL","IE00BZ1NCS44","0.28%","26.1%"],
+    ["iShares Diversified Commodity Swap ETF","ICOM","IE00BDFL4P12","0.19%","-"],
+    ["UBS Bloomberg Commodity CMCI SF ETF USD Acc","BCFU","IE00BYYLVH00","0.34%","16.3%"],
+    ["UBS CMCI Composite SF ETF USD Acc","CCUSAS","IE00B53H0131","0.34%","22.2%"]
   ]}
 ];
+
+const europaEurHEtfs = {
+  "Caixa e Curto Prazo":[["iShares $ Treasury Bond 1-3yr UCITS ETF EUR Hedged","IBTE","IE00BDFK1573","-","-"]],
+  "Títulos do Tesouro EUA e Governo":[["Vanguard USD Treasury Bond UCITS ETF EUR Hedged","VDTE","IE00BMX0B631","-","-"]],
+  "Títulos Globais":[["iShares Core Global Aggregate Bond UCITS ETF EUR Hedged","AGGH","IE00BDBRDM35","-","-"]],
+  "Títulos Protegidos da Inflação":[["iShares $ TIPS 0-5 UCITS ETF EUR Hedged","CBUL","IE000WIQIPT2","-","-"]],
+  "Corporativo Grau de Investimento":[
+    ["iShares $ Short Duration Corp Bond UCITS ETF EUR Hedged","CEBU","IE000AWT6D61","-","-"],
+    ["iShares $ Corp Bond UCITS ETF EUR Hedged","LQEE","IE00BF3N6Y61","-","-"]
+  ],
+  "High Yield":[["iShares $ High Yield Corp Bond UCITS ETF EUR Hedged","IHYE","IE00BF3N7102","-","-"]],
+  "Títulos de Mercados Emergentes":[["iShares J.P. Morgan $ EM Bond UCITS ETF EUR Hedged","3SUD","IE00BJ5JPH63","-","-"]],
+  "EUA Large-Cap Blend (S&P 500)":[["iShares S&P 500 EUR Hedged ETF Acc","IUSE","IE00B3ZW0K18","-","-"]],
+  "EUA Crescimento":[["iShares NASDAQ 100 UCITS ETF EUR Hedged","NQSE","IE00BYVQ9F29","-","-"]],
+  "Ações Globais (MSCI World, FTSE All-World)":[["UBS MSCI ACWI SF ETF hEUR Acc","ACWIE","IE00BYM11K57","-","-"]],
+  "Europa e Desenvolvidos ex-EUA":[["iShares Core MSCI Europe UCITS ETF EUR Hedged","CEBZ","IE000MAO75G5","-","-"]],
+  "Japão":[["iShares Core MSCI Japan IMI UCITS ETF EUR Hedged","SJPE","IE00BKT6FV49","-","-"]]
+};
+
+function withEurHEtfs(groups) {
+  return groups.map((group)=>({...group,products:[...group.products,...(europaEurHEtfs[group.name] || [])]}));
+}
 
 function renderEtfCard(group, product) {
   const performance = Number.parseFloat(product[4].replace(",", "."));
@@ -447,50 +558,6 @@ if (etfPanel) {
   renderEtfGroup(0);
 }
 
-const usLegacyEtfGroups = [
-  {name:"Short Term Treasury", products:[
-    ["iShares $ Treasury Bd 1-3yr ETF USD Acc","IBTA","IE00BYXPSP02","0.07%","+1.3%"],
-    ["iShares $ Treasury Bd 1-3y ETF USD Dist","IDBT","IE00B14X4S71","0.07%","+1.3%"]
-  ]},
-  {name:"US Treasury", products:[
-    ["iShares $ Treasury Bd 20+y ETF USD Acc","DTLA","IE00BFM6TC58","0.07%","-3.5%"],
-    ["Vanguard USD Trs Bd ETF USD Acc","VDTA","IE00BGYWFS63","0.07%","-0.8%"],
-    ["Invesco US Trs Bd 7-10 Yr ETF USD Dis","TREX","IE00BF2FN646","0.06%","-2.0%"],
-    ["Invesco US Treasury Bond ETF USD Dis","TRES","IE00BF2GFH28","0.06%","-0.8%"]
-  ]},
-  {name:"Global Aggregate", products:[
-    ["iShares Core Global Aggt Bd ETF USD Dist","AGGG","IE00B3F81409","0.10%","-1.4%"],
-    ["Vanguard Global Aggt Bd ETF USD H Acc","VAGU","IE00BG47KJ78","0.10%","-0.2%"],
-    ["State Street SPDR Bloomberg Global Aggregate Bond ETF","GLAG","IE00B43QJJ40","0.10%","-1.7%"],
-    ["iShares Global Govt Bond ETF USD Acc","IGLA","IE00BYZ28V50","0.20%","-2.9%"]
-  ]},
-  {name:"Inflation Linked Short Duration", products:[
-    ["iShares $ TIPS ETF USD Acc","IDTP","IE00B1FZSC47","0.10%","-0.9%"],
-    ["Amundi US TIPS ETF Dist","TIPU","LU1452600270","0.18%","-0.9%"],
-    ["iShares $ TIPS 0-5 ETF USD Dist","TIP5","IE00BDQYWQ65","0.10%","+0.9%"]
-  ]},
-  {name:"Short Duration Investment Grade", products:[
-    ["iShares $ Short Dur Corp Bd ETF USD Acc","SDIA","IE00BYXYYP94","0.20%","+1.3%"],
-    ["iShares $ Short Dur Corp Bd ETF USD Dist","SDIG","IE00BCRY5Y77","0.20%","+1.3%"]
-  ]},
-  {name:"Investment Grade", products:[
-    ["iShares $ Corp Bond ETF USD Acc","LQDA","IE00BYXYYJ35","0.20%","-2.2%"],
-    ["iShares Global Corp Bond ETF USD Dist","CORP","IE00B7J7TB45","0.20%","-2.2%"],
-    ["iShares Global Corp Bond ETF USD Acc","CRPA","IE00BFM6TB42","0.20%","-2.2%"],
-    ["iShares $ Floating Rate Bd ETF USD Acc","FLOA","IE00BDFGJ627","0.10%","+3.6%"]
-  ]},
-  {name:"High Yield", products:[
-    ["iShares $ High Yld Corp Bd ETF USD Acc","IHYA","IE00BYXYYL56","0.50%","+0.3%"],
-    ["iShares Global HY Corp Bd ETF USD Dist","HYLD","IE00B74DQ490","0.50%","-1.4%"],
-    ["iShares Global HY Corp Bd ETF USD Acc","HYLA","IE00BYWZ0440","0.50%","-1.4%"]
-  ]},
-  {name:"Emerging Markets Sovereign", products:[
-    ["iShares JP Morgan $ EM Bd ETF USD Acc","JPEA","IE00BYXYYK40","0.45%","-0.3%"],
-    ["iShares JP Morgan Advcd $ EM Bd ETF $Acc","EMSA","IE00BF553838","0.45%","-0.5%"],
-    ["iShares JP Morgan Advcd $ EM Bd ETF USD Dist","EMES","IE00BDDRDW15","0.45%","-0.5%"]
-  ]}
-];
-
 function renderPlatformEtfs(panelId, groups, panelNotice) {
   const panel = document.getElementById(panelId);
   if (!panel) return;
@@ -522,34 +589,7 @@ function renderPlatformEtfs(panelId, groups, panelNotice) {
 }
 
 function mergeUsEtfsWithReference() {
-  const groups = etfGroups.map((group)=>({...group,products:[...group.products]}));
-  const groupsByName = new Map(groups.map((group)=>[group.name,group]));
-  const isins = new Set(groups.flatMap((group)=>group.products.map((product)=>product[2])));
-  const legacyCategories = {
-    "Short Term Treasury":"Caixa e Curto Prazo",
-    "US Treasury":"Títulos do Tesouro EUA e Governo",
-    "Global Aggregate":"Títulos Globais",
-    "Inflation Linked Short Duration":"Títulos Protegidos da Inflação",
-    "Short Duration Investment Grade":"Corporativo Grau de Investimento",
-    "Investment Grade":"Corporativo Grau de Investimento",
-    "High Yield":"High Yield",
-    "Emerging Markets Sovereign":"Títulos de Mercados Emergentes"
-  };
-
-  usLegacyEtfGroups.forEach((legacyGroup)=>{
-    const category = legacyCategories[legacyGroup.name];
-    const target = groupsByName.get(category);
-    if (!target) throw new Error(`Categoria UCITS sem correspondência: ${legacyGroup.name}`);
-
-    legacyGroup.products.forEach((product)=>{
-      if (!isins.has(product[2])) {
-        target.products.push(product);
-        isins.add(product[2]);
-      }
-    });
-  });
-
-  return groups;
+  return etfGroups.map((group)=>({...group,products:[...group.products]}));
 }
 
 function reorderPlatformEtfGroups(groups, order, rotation) {
@@ -586,7 +626,9 @@ const usEtfGroupOrder = [
   "Títulos de Mercados Emergentes",
   "Tecnologia",
   "Financeiro",
-  "Saúde e Biotecnologia"
+  "Saúde e Biotecnologia",
+  "Temáticos",
+  "Commodities"
 ];
 
 const europaEtfGroupOrder = [
@@ -608,11 +650,13 @@ const europaEtfGroupOrder = [
   "Títulos de Mercados Emergentes",
   "Financeiro",
   "Saúde e Biotecnologia",
-  "EUA Small e Mid Cap"
+  "EUA Small e Mid Cap",
+  "Temáticos",
+  "Commodities"
 ];
 
 const usEtfGroups = reorderPlatformEtfGroups(mergeUsEtfsWithReference(), usEtfGroupOrder, 1);
-const europaEtfGroups = reorderPlatformEtfGroups(etfGroups, europaEtfGroupOrder, 2);
+const europaEtfGroups = reorderPlatformEtfGroups(withEurHEtfs(etfGroups), europaEtfGroupOrder, 2);
 
 renderPlatformEtfs("us-panel-etfs", usEtfGroups, "Confira na plataforma as taxas atualizadas.");
 renderPlatformEtfs("europa-panel-etfs", europaEtfGroups, "Confira na plataforma as taxas atualizadas.");
